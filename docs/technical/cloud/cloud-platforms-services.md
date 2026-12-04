@@ -52,8 +52,6 @@ Nelle nuove di Windows 11 non fa bypassare la connessione alla rete e l'accesso 
 - **Source**: `ARCHITETTURA [HOSTNAME_56] 20052026_b5a58014.md`
 - **Graph community**: 6
 
-Nei dettagli del networking si può anche vedere l’Hostname ([RIMOSSO]). Cloud center Accedendo al pannello di controllo del FS https://[RIMOSSO]/ con: ***RIMOSSO*** me7chaik7hoT Si
-
 *Technology stack: to be enriched from source document.*
 
 ### Seeweb (provider cloud)
