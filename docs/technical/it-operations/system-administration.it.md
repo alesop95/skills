@@ -21,11 +21,12 @@ Proxmox VE, Windows Server 2022, Ubuntu Server 24.04 LTS, Docker, PowerShell, ro
 ### Progetti personali
 
 - [sync-dev](https://alesop95.github.io/projects/personal/sync-dev/) (06/2026 - in corso): Un backup personale per Windows costruito con soli strumenti nativi: robocopy, Utilità di pianificazione e PowerShell. Controlla disco di destinazione, salute del volume e spazio prima di copiare, limita nel tempo le interrogazioni dei dischi, e l'ho rinforzato dopo guasti reali dei dischi.
+- [windows-status](https://alesop95.github.io/projects/personal/windows-status/) (06/2026 - in corso): Ho scritto l'impianto che porta un Windows 11 vergine a uno stato alleggerito e documentato: un menu unico guida immagine iniziale, profilo, verifica degli strumenti e debloat in due tempi, con script generici versionati e i dati di ogni macchina fuori dal repository.
 
 ### Esperienze precedenti
 
 *Dai documenti di lavoro precedenti ai repository dei progetti; non c'è una pagina pubblica da collegare.*
 
 - (2025-2026) Ho scritto e applicato procedure per reinstallare portatili con Windows 11 o con una sessione live di Ubuntu, clonare dischi e rimuovere il software del produttore, con controlli in PowerShell prima e dopo.
-- (2024-2026) Ho gestito l'assistenza di primo livello ai colleghi: icone corrotte nella barra, anteprime dei file scomparse, accesso desktop remoto, caselle bloccate, con una breve procedura scritta per ogni caso risolto.
-- (2022-2026) Ho amministrato il server condiviso delle memorie di traduzione usato dai linguisti: permessi su memorie e terminologia, procedure di esportazione, creazione dei progetti, integrazione con l'archiviazione cloud dei file.
+- (2024-2026) Ho gestito l'assistenza di primo livello al team: icone corrotte nella barra, anteprime dei file scomparse, accesso desktop remoto, caselle bloccate, con una breve procedura scritta per ogni caso risolto.
+- (2024-2026) Ho amministrato il server condiviso delle memorie di traduzione usato dai linguisti: permessi su memorie e terminologia, procedure di esportazione, creazione dei progetti, integrazione con l'archiviazione cloud dei file.

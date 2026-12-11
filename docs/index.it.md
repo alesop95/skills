@@ -12,14 +12,14 @@ Questo sito elenca che cosa so fare, competenza per competenza, e per ognuna i p
 ## Sicurezza
 
 - [Cybersecurity e governance IT](technical/security/cybersecurity-it-governance.md): 5 progetti
-- [Protezione dei dati, prove digitali e crittografia](technical/security/data-protection-cryptography.md): 12 progetti
-- [Hardening di sistemi e applicazioni](technical/security/system-application-hardening.md): 9 progetti
+- [Protezione dei dati, prove digitali e crittografia](technical/security/data-protection-cryptography.md): 11 progetti
+- [Hardening di sistemi e applicazioni](technical/security/system-application-hardening.md): 10 progetti
 
 ## Operazioni IT
 
-- [Amministrazione di sistema e diagnosi dei guasti](technical/it-operations/system-administration.md): 4 progetti
-- [Amministrazione di Microsoft 365](technical/it-operations/microsoft-365-business.md): 3 progetti
-- [Monitoraggio, raccolta log e gestione degli endpoint](technical/it-operations/monitoring-endpoint-management.md): 4 progetti
+- [Amministrazione di sistema e diagnosi dei guasti](technical/it-operations/system-administration.md): 5 progetti
+- [Amministrazione di Microsoft 365](technical/it-operations/microsoft-365-business.md): 2 progetti
+- [Monitoraggio, raccolta log e gestione degli endpoint](technical/it-operations/monitoring-endpoint-management.md): 5 progetti
 
 ## Ingegneria del software
 

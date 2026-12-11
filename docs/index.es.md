@@ -12,14 +12,14 @@ Este sitio recoge lo que sé hacer, competencia por competencia, y para cada una
 ## Seguridad
 
 - [Ciberseguridad y gobierno de TI](technical/security/cybersecurity-it-governance.md): 5 proyectos
-- [Protección de datos, pruebas digitales y criptografía](technical/security/data-protection-cryptography.md): 12 proyectos
-- [Bastionado de sistemas y aplicaciones](technical/security/system-application-hardening.md): 9 proyectos
+- [Protección de datos, pruebas digitales y criptografía](technical/security/data-protection-cryptography.md): 11 proyectos
+- [Bastionado de sistemas y aplicaciones](technical/security/system-application-hardening.md): 10 proyectos
 
 ## Operaciones de TI
 
-- [Administración de sistemas y diagnóstico de averías](technical/it-operations/system-administration.md): 4 proyectos
-- [Administración de Microsoft 365](technical/it-operations/microsoft-365-business.md): 3 proyectos
-- [Monitorización, registros y gestión de endpoints](technical/it-operations/monitoring-endpoint-management.md): 4 proyectos
+- [Administración de sistemas y diagnóstico de averías](technical/it-operations/system-administration.md): 5 proyectos
+- [Administración de Microsoft 365](technical/it-operations/microsoft-365-business.md): 2 proyectos
+- [Monitorización, registros y gestión de endpoints](technical/it-operations/monitoring-endpoint-management.md): 5 proyectos
 
 ## Ingeniería de software
 

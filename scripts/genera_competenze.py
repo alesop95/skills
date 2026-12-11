@@ -77,6 +77,8 @@ RIMANDI = {
     "technical/management/product-management": "plan",
     "technical/management/technical-hiring-evaluation": "lead",
     "technical/management/ux-ui-design": "sw-full",
+    # Le soft skill sono confluite in Leadership il 2026-12-11.
+    "soft/index": "lead",
 }
 
 INIZIO_NAV = "# >>> nav generato da scripts/genera_competenze.py, non modificare a mano\n"
@@ -207,7 +209,6 @@ def blocco_nav(dati: dict) -> tuple[str, str]:
         nav.append(f"  - {nomi['en']}:")
         for c in comp:
             nav.append(f"    - {c['titolo']['en']}: {c['percorso']}.md")
-    nav.append("  - Soft Skills: soft/index.md")
     traduzioni = {}
     for lingua in ("it", "es"):
         voci = {"Home": {"it": "Home", "es": "Inicio"}[lingua]}

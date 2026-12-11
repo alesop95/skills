@@ -15,7 +15,7 @@ Markdown, LaTeX (LuaLaTeX, memoir, biblatex), MkDocs, Git, Architecture Decision
 *Company projects are described without names of the company, its customers or suppliers.*
 
 - [Assisted filling of security and privacy questionnaires and a company document base](https://alesop95.github.io/projects/en/company/security-questionnaire-compiler/) (08/2026 - ongoing): Part of the project turns the company's content into branded documents: Markdown to HTML, Word and PDF with a design system, with each statement traceable to its source document. Documentation rules and checks run at every closure. Sole developer.
-- [Scenia®: multilingual SaaS portal for a translation service](https://alesop95.github.io/projects/en/company/translation-service-portal/) (10/2024 - ongoing): In a product team that is mostly a colleague's code, I introduced the documentation system with decision records, technical sheets and versioned memory, later adopted by the team, and a sheet linking the product to external regulatory obligations. Used in a product in production.
+- [Scenia®: multilingual SaaS portal for a translation service](https://alesop95.github.io/projects/en/company/translation-service-portal/) (10/2024 - ongoing): In a product team that is mostly the team's code, I introduced the documentation system with decision records, technical sheets and versioned memory, later adopted by the team, and a sheet linking the product to external regulatory obligations. Used in a product in production.
 - [Corporate network design and documentation](https://alesop95.github.io/projects/en/company/network-infrastructure-documentation/) (10/2024 - ongoing; documentation repository since 06/2026): A documentation repository with narrative and technical layers, a timeline of interventions and a network map generated from a JSON source of truth, plus scripts comparing the documented topology with infrastructure snapshots. I am the technical owner; AI assistants help write it.
 
 ### Personal projects
@@ -32,4 +32,4 @@ Markdown, LaTeX (LuaLaTeX, memoir, biblatex), MkDocs, Git, Architecture Decision
 
 *From work documents that predate the project repositories; no public page to link.*
 
-- (2022-2026) I kept a library of written operating procedures for the IT service: reimaging, backup restore, translation-memory export, year-end ERP changes and recurring user problems, each in a step-by-step format.
+- (2024-2026) I kept a library of written operating procedures for the IT service: reimaging, backup restore, translation-memory export, year-end ERP changes and recurring user problems, each in a step-by-step format.

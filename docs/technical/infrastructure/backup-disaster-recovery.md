@@ -2,7 +2,7 @@
 
 At work I configured the backup of the virtual machines to a network NAS with scheduled jobs, and I ran isolated restore tests: the VM is restored powered off and without network, and the content is checked with SHA-256 hashes. I also investigated backup speed through successive measurements.
 
-I wrote a PowerShell script that drives, with AutoHotkey, a translation-memory export tool that has no API, creating dated folders with a retention policy. In 2026 I prepared an encrypted share on the NAS for a new export whose code belongs to a colleague.
+I wrote a PowerShell script that drives, with AutoHotkey, a translation-memory export tool that has no API, creating dated folders with a retention policy. In 2026 I prepared an encrypted share on the NAS for a new export whose code belongs to the team.
 
 In personal projects I built a robocopy-based local backup with checks on the destination disk identity, and encrypted age backups copied to cloud object storage for a self-hosted password manager, with a restore actually tested. A home NAS with a mirrored ZFS pool is still being assembled.
 

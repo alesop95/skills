@@ -21,11 +21,12 @@ Proxmox VE, Windows Server 2022, Ubuntu Server 24.04 LTS, Docker, PowerShell, ro
 ### Proyectos personales
 
 - [sync-dev](https://alesop95.github.io/projects/es/personal/sync-dev/) (06/2026 - en curso): Una copia de seguridad personal para Windows hecha solo con herramientas nativas: robocopy, el Programador de tareas y PowerShell. Comprueba el disco de destino, la salud del volumen y el espacio antes de copiar y la reforcé tras fallos reales de disco.
+- [windows-status](https://alesop95.github.io/projects/es/personal/windows-status/) (06/2026 - en curso): Escribí el sistema que lleva un Windows 11 recién instalado a un estado aligerado y documentado: un único menú guía la imagen inicial, el perfil, la verificación de las herramientas y un debloat en dos fases, con scripts genéricos versionados y los datos de cada máquina fuera del repositorio.
 
 ### Experiencia anterior
 
 *De documentos de trabajo anteriores a los repositorios de los proyectos; no hay una página pública que enlazar.*
 
 - (2025-2026) Escribí y apliqué procedimientos para reinstalar portátiles con Windows 11 o con una sesión live de Ubuntu, clonar discos y quitar el software del fabricante, con comprobaciones en PowerShell antes y después.
-- (2024-2026) Atendí el soporte de primer nivel a los compañeros: iconos dañados en la barra, vistas previas de archivos perdidas, acceso a escritorio remoto, buzones bloqueados, con un breve procedimiento escrito por cada caso resuelto.
-- (2022-2026) Administré el servidor compartido de memorias de traducción que usan los lingüistas: permisos sobre memorias y terminología, procedimientos de exportación, creación de proyectos e integración con el almacenamiento de archivos en la nube.
+- (2024-2026) Atendí el soporte de primer nivel al equipo: iconos dañados en la barra, vistas previas de archivos perdidas, acceso a escritorio remoto, buzones bloqueados, con un breve procedimiento escrito por cada caso resuelto.
+- (2024-2026) Administré el servidor compartido de memorias de traducción que usan los lingüistas: permisos sobre memorias y terminología, procedimientos de exportación, creación de proyectos e integración con el almacenamiento de archivos en la nube.

@@ -2,7 +2,7 @@
 
 I build web applications end to end: data model, backend, interface, authentication and deployment. My main stack is TypeScript with Next.js and React, Prisma on PostgreSQL, Node.js with Fastify, and Python with FastAPI; for small personal products I also use Firebase and static sites.
 
-At work I design and write full-stack tools for the company: an IT asset and ISO/IEC 27001 compliance portal, a translation quality checker and an internal generative AI assistant. On Scenia, the company's customer portal, the application structure is my colleague's work; my part is security, the Python backend middleware, release and domain decisions on the ERP integration.
+At work I design and write full-stack tools for the company: an IT asset and ISO/IEC 27001 compliance portal, a translation quality checker and an internal generative AI assistant. On Scenia, the company's customer portal, the application structure is the team's work; my part is security, the Python backend middleware, release and domain decisions on the ERP integration.
 
 Outside work I maintain several personal products, from a wedding web app to a civic participation platform. Some are stopped or not yet in production, and I say so in each page.
 
@@ -17,7 +17,7 @@ TypeScript, Next.js, React, Node.js, Prisma, PostgreSQL, Python, FastAPI, Fastif
 *Company projects are described without names of the company, its customers or suppliers.*
 
 - [IT asset management portal and ISO/IEC 27001 compliance](https://alesop95.github.io/projects/en/company/it-asset-management-portal/) (06/2026 - ongoing): I designed and built it as product owner and sole full-stack developer: Fastify backend with runtime validation, React frontend, typed PostgreSQL schema, Keycloak sign-in and an append-only audit log. It is an internal pilot, not exposed outside.
-- [Scenia®: multilingual SaaS portal for a translation service](https://alesop95.github.io/projects/en/company/translation-service-portal/) (10/2024 - ongoing): Scenia is a team product and the application framework is my colleague's. My full-stack work is the global access middleware on the Python backend, with separate tokens for calls, callbacks and progress, the security work in production and the domain decisions of the ERP integration, now suspended.
+- [Scenia®: multilingual SaaS portal for a translation service](https://alesop95.github.io/projects/en/company/translation-service-portal/) (10/2024 - ongoing): Scenia is a team product and the application framework is the team's. My full-stack work is the global access middleware on the Python backend, with separate tokens for calls, callbacks and progress, the security work in production and the domain decisions of the ERP integration, now suspended.
 - [Internal generative artificial intelligence platform](https://alesop95.github.io/projects/en/company/internal-generative-ai-platform/) (03/2025 - ongoing): Rewrote the internal assistant in 2026 with a Node.js backend, a React frontend and Qdrant, in containers behind a reverse proxy, with sign-in through the company identity. It is a RAG chat over internal documents, in production.
 
 ### Personal projects

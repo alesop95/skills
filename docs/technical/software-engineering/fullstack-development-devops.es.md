@@ -2,7 +2,7 @@
 
 Construyo aplicaciones web de principio a fin: modelo de datos, backend, interfaz, autenticación y despliegue. Mi stack principal es TypeScript con Next.js y React, Prisma sobre PostgreSQL, Node.js con Fastify y Python con FastAPI; para los productos personales pequeños uso también Firebase y sitios estáticos.
 
-En la empresa diseño y escribo herramientas full-stack: un portal de gestión de activos de TI y conformidad ISO/IEC 27001, un verificador de calidad de traducciones y un asistente interno de inteligencia artificial generativa. En Scenia, el portal de clientes de la empresa, la estructura de la aplicación es obra de mi compañero; mi parte es la seguridad, el middleware del backend en Python, el despliegue y las decisiones de dominio sobre la integración con el ERP.
+En la empresa diseño y escribo herramientas full-stack: un portal de gestión de activos de TI y conformidad ISO/IEC 27001, un verificador de calidad de traducciones y un asistente interno de inteligencia artificial generativa. En Scenia, el portal de clientes de la empresa, la estructura de la aplicación es obra del equipo; mi parte es la seguridad, el middleware del backend en Python, el despliegue y las decisiones de dominio sobre la integración con el ERP.
 
 Fuera del trabajo mantengo varios productos personales, desde una aplicación web para una boda hasta una plataforma de participación cívica. Algunos están parados o aún no están en producción, y cada página lo indica.
 
@@ -17,7 +17,7 @@ TypeScript, Next.js, React, Node.js, Prisma, PostgreSQL, Python, FastAPI, Fastif
 *Los proyectos de empresa se describen sin los nombres de la empresa, sus clientes ni sus proveedores.*
 
 - [Portal de gestión de activos de TI y cumplimiento ISO/IEC 27001](https://alesop95.github.io/projects/es/company/it-asset-management-portal/) (06/2026 - en curso): Lo diseñé y desarrollé como product owner y único desarrollador full-stack: backend Fastify con validación en tiempo de ejecución, frontend React, esquema PostgreSQL tipado, acceso con Keycloak y registro de auditoría de solo añadir. Es un piloto interno, no expuesto al exterior.
-- [Scenia®: portal SaaS multilingüe para un servicio de traducción](https://alesop95.github.io/projects/es/company/translation-service-portal/) (10/2024 - en curso): Scenia es un producto de equipo y la estructura de la aplicación es de mi compañero. Mi trabajo full-stack es el middleware global de acceso en el backend Python, con tokens separados para llamadas, callbacks y progreso, el trabajo de seguridad en producción y las decisiones de dominio de la integración con el ERP, hoy suspendida.
+- [Scenia®: portal SaaS multilingüe para un servicio de traducción](https://alesop95.github.io/projects/es/company/translation-service-portal/) (10/2024 - en curso): Scenia es un producto de equipo y la estructura de la aplicación es del equipo. Mi trabajo full-stack es el middleware global de acceso en el backend Python, con tokens separados para llamadas, callbacks y progreso, el trabajo de seguridad en producción y las decisiones de dominio de la integración con el ERP, hoy suspendida.
 - [Plataforma interna de inteligencia artificial generativa](https://alesop95.github.io/projects/es/company/internal-generative-ai-platform/) (03/2025 - en curso): En 2026 reescribí el asistente interno con backend Node.js, frontend React y Qdrant, en contenedores detrás de un proxy inverso y con acceso mediante la identidad corporativa. Es un chat RAG sobre documentos internos, en producción.
 
 ### Proyectos personales

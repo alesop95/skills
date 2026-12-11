@@ -21,11 +21,12 @@ Proxmox VE, Windows Server 2022, Ubuntu Server 24.04 LTS, Docker, PowerShell, ro
 ### Personal projects
 
 - [sync-dev](https://alesop95.github.io/projects/en/personal/sync-dev/) (06/2026 - ongoing): A personal Windows backup built only with native tools: robocopy, Task Scheduler and PowerShell. It checks the destination disk, volume health and free space before copying, caps disk queries with a timeout, and I hardened it after real disk failures.
+- [windows-status](https://alesop95.github.io/projects/en/personal/windows-status/) (06/2026 - ongoing): I wrote the setup that brings a fresh Windows 11 machine to a debloated, documented state: a single menu drives the initial image, the profile, tool verification and a two-stage debloat, with generic versioned scripts and each machine's data kept out of the repository.
 
 ### Earlier work
 
 *From work documents that predate the project repositories; no public page to link.*
 
 - (2025-2026) I wrote and applied procedures to reimage laptops with Windows 11 or an Ubuntu live session, clone disks, and remove manufacturer software, with PowerShell checks before and after the reinstall.
-- (2024-2026) I handled first-line support for colleagues: corrupted taskbar icons, missing file previews, remote desktop access, locked mailboxes, with a short written procedure for each case solved.
-- (2022-2026) I administered the shared translation-memory server used by the linguists: user permissions on memories and terminology, export procedures, project set-up, and the integration with the cloud file storage.
+- (2024-2026) I handled first-line support for the team: corrupted taskbar icons, missing file previews, remote desktop access, locked mailboxes, with a short written procedure for each case solved.
+- (2024-2026) I administered the shared translation-memory server used by the linguists: user permissions on memories and terminology, export procedures, project set-up, and the integration with the cloud file storage.

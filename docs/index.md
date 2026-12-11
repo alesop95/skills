@@ -12,14 +12,14 @@ This site lists what I can do, competence by competence, and for each one the pr
 ## Security
 
 - [Cybersecurity & IT Governance](technical/security/cybersecurity-it-governance.md): 5 projects
-- [Data Protection, Evidence & Cryptography](technical/security/data-protection-cryptography.md): 12 projects
-- [System & Application Hardening](technical/security/system-application-hardening.md): 9 projects
+- [Data Protection, Evidence & Cryptography](technical/security/data-protection-cryptography.md): 11 projects
+- [System & Application Hardening](technical/security/system-application-hardening.md): 10 projects
 
 ## IT Operations
 
-- [System Administration & Troubleshooting](technical/it-operations/system-administration.md): 4 projects
-- [Microsoft 365 Administration](technical/it-operations/microsoft-365-business.md): 3 projects
-- [Monitoring, Logging & Endpoint Management](technical/it-operations/monitoring-endpoint-management.md): 4 projects
+- [System Administration & Troubleshooting](technical/it-operations/system-administration.md): 5 projects
+- [Microsoft 365 Administration](technical/it-operations/microsoft-365-business.md): 2 projects
+- [Monitoring, Logging & Endpoint Management](technical/it-operations/monitoring-endpoint-management.md): 5 projects
 
 ## Software Engineering
 

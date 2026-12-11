@@ -15,7 +15,7 @@ Markdown, LaTeX (LuaLaTeX, memoir, biblatex), MkDocs, Git, Architecture Decision
 *I progetti aziendali sono descritti senza i nomi dell'azienda, dei clienti e dei fornitori.*
 
 - [Compilazione assistita dei questionari di sicurezza e privacy e base documentale aziendale](https://alesop95.github.io/projects/company/security-questionnaire-compiler/) (08/2026 - in corso): Una parte del progetto trasforma i contenuti dell'azienda in documenti con la grafica aziendale: da Markdown a HTML, Word e PDF con un design system, con ogni affermazione risalibile al documento di origine. Regole e controlli sulla documentazione girano a ogni chiusura. Unico sviluppatore.
-- [Scenia®: portale SaaS multilingua per un servizio di traduzione](https://alesop95.github.io/projects/company/translation-service-portal/) (10/2024 - in corso): In un team di prodotto il cui codice è in gran parte di un collega, ho introdotto il sistema di documentazione con registri delle decisioni, schede tecniche e memoria versionata, poi adottato dal team, e una scheda degli obblighi normativi esterni. Prodotto in produzione.
+- [Scenia®: portale SaaS multilingua per un servizio di traduzione](https://alesop95.github.io/projects/company/translation-service-portal/) (10/2024 - in corso): In un team di prodotto il cui codice è in gran parte del team, ho introdotto il sistema di documentazione con registri delle decisioni, schede tecniche e memoria versionata, poi adottato dal team, e una scheda degli obblighi normativi esterni. Prodotto in produzione.
 - [Progettazione e documentazione della rete aziendale](https://alesop95.github.io/projects/company/network-infrastructure-documentation/) (10/2024 - in corso; repository di documentazione dal 06/2026): Un repository di documentazione con livelli narrativo e tecnico, una timeline degli interventi e una mappa di rete generata da una fonte di verità in JSON, più script che confrontano la topologia con gli snapshot. Sono il responsabile tecnico; assistenti di IA aiutano a scriverlo.
 
 ### Progetti personali
@@ -32,4 +32,4 @@ Markdown, LaTeX (LuaLaTeX, memoir, biblatex), MkDocs, Git, Architecture Decision
 
 *Dai documenti di lavoro precedenti ai repository dei progetti; non c'è una pagina pubblica da collegare.*
 
-- (2022-2026) Ho tenuto una raccolta di procedure operative scritte per il servizio IT: reinstallazione dei PC, ripristino dei backup, esportazione delle memorie di traduzione, cambio anno del gestionale e problemi ricorrenti degli utenti, ciascuna passo per passo.
+- (2024-2026) Ho tenuto una raccolta di procedure operative scritte per il servizio IT: reinstallazione dei PC, ripristino dei backup, esportazione delle memorie di traduzione, cambio anno del gestionale e problemi ricorrenti degli utenti, ciascuna passo per passo.

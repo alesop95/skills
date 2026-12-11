@@ -18,10 +18,9 @@ Microsoft 365, Exchange Online, Microsoft Graph, PowerShell, Outlook COM automat
 
 - [Toolkit de exportación y archivado de buzones de correo](https://alesop95.github.io/projects/es/company/mailbox-export-archiving-toolkit/) (06/2026, concluido): Exporté dos buzones compartidos completos con su archivo desde Outlook clásico, porque la herramienta del lado del servidor exigía una licencia adicional. Probé la integridad con recuentos por carpeta, archivé con SHA-256 y escribí un script Graph para los chats.
 - [Toolkit de monitorización de buzones de correo corporativos](https://alesop95.github.io/projects/es/company/mailbox-monitoring-toolkit/) (05/2026 - en curso): Escribí y ejecuto cada día un script que lee todos los buzones con Graph y Exchange Online con autenticación por certificado, guarda 22 métricas por buzón en SQLite y envía avisos al 80% y al 95% de ocupación. Funciona a diario desde mayo de 2026.
-- [Adquisición documentada de conversaciones con cadena de custodia](https://alesop95.github.io/projects/es/company/conversation-evidence-acquisition/) (11/2026 - en curso): Construí herramientas PowerShell y Python que adquieren una conversación directa con Microsoft Graph solo tras un encargo firmado, y producen vistas legibles, archivo técnico, acta en PDF y manifiesto SHA-256, cotejando cada mensaje entre las copias.
 
 ### Experiencia anterior
 
 *De documentos de trabajo anteriores a los repositorios de los proyectos; no hay una página pública que enlazar.*
 
-- (2024-2026) Administré el tenant de Microsoft 365: creación de cuentas para los nuevos compañeros y de sus carpetas en la nube, archivos de los buzones y un plan de acción para la autenticación multifactor.
+- (2024-2026) Administré el tenant de Microsoft 365: creación de cuentas para los nuevos miembros del equipo y de sus carpetas en la nube, archivos de los buzones y un plan de acción para la autenticación multifactor.
