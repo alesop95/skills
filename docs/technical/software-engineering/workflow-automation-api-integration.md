@@ -1,40 +1,31 @@
-# Workflow Automation & API Integration (n8n)
+# Workflow Automation & API Integration
 
-## Overview
+I automate repetitive work and connect systems that do not talk to each other. At work this means a backend that links a customer portal to a project management system and a machine translation engine, scripts that prepare material for translation, a daily backup of translation memories driven through a tool with no programmable interface, and a mailbox monitoring toolkit with scheduled jobs and alerts.
 
-Design and operation of cross-system workflow automation via n8n, connecting line-of-business applications, LLM pipelines, RMM platforms, and corporate communication channels through REST API integrations and event-driven triggers.
+In personal projects I wrote a Telegram bot and a script that updates an Excel price list from a public REST API. I mostly write Python and PowerShell, with scheduled tasks to run them. Some of this work is done by colleagues and I say which part is mine; some personal projects are stopped.
 
-## Technologies & tools
+## Tools and technologies
 
-- **n8n**: primary workflow automation platform
-- REST APIs across business platforms
-- Webhook-based event triggers
-- See also LLMs & Generative AI for n8n integration with Zep/Ollama
-- See also Microsoft 365 Business for Power Automate as alternative
+Python, PowerShell, FastAPI, Microsoft Graph, Exchange Online PowerShell, Windows Task Scheduler, AutoHotkey, SQLite, openpyxl, REST API, python-telegram-bot, xlwings, Docker.
 
-## Responsibilities & operational scope
+## Where it shows
 
-*Capability stub. Skill entries are populated automatically from anonymized project documentation.*
+### At work
 
-## Projects & evidence
+*Company projects are described without names of the company, its customers or suppliers.*
 
-### Default power plan.ps1
-<!-- graphify-evidence-id: b40b8f665a3a -->
+- [Automation for language production](https://alesop95.github.io/projects/en/company/translation-production-automation/) (10/2024 - ongoing): Python scripts that prepare material for translation and a daily PowerShell backup of the translation memories, with AutoHotkey driving the export tool, retention and a scheduled task. Written by me, with a colleague on one folder. The flow is now being moved to a new network destination.
+- [Integration backend for a translation service](https://alesop95.github.io/projects/en/company/translation-integration-backend/) (11/2025 - ongoing): A REST backend that links the customer portal to a translation project system and a machine translation engine, from quote to first draft. It is mostly colleagues' work. I created the repository, did the security review and fixed the credit calculation.
+- [Forwarding RMM platform alerts to Telegram](https://alesop95.github.io/projects/en/company/rmm-alert-relay/) (07/2026 - ongoing): Runs as a scheduled task and is covered by tests against simulated services, so that it can change without touching the real platform.
+- [Impact analysis and integrations on the company ERP](https://alesop95.github.io/projects/en/company/erp-integration-impact-analysis/) (05/2025 - ongoing): The portal-to-ERP integration creates records automatically instead of by hand; it is a prototype, documented as not yet fit for production.
+- [Corporate mailbox monitoring toolkit](https://alesop95.github.io/projects/en/company/mailbox-monitoring-toolkit/) (05/2026 - ongoing): A PowerShell toolkit, written and run by me, that reads all mailboxes through Microsoft Graph with certificate authentication, stores 22 metrics in SQLite and sends threshold alerts. Excel reports are produced by Python. In daily use since May 2026.
 
-- **Source**: `Default power plan.ps1`
-- **Graph community**: 51
+### Personal projects
 
-﻿# Choose your default power plan Category: Tool Options: Balanced; High Performance; Power Saver param([string]$choice) if ($choice -eq "High Performance") { powercfg -setactive SCHEME_MIN }
+- [telegram-bot](https://alesop95.github.io/projects/en/personal/telegram-bot/) (09/2025 - 06/2026, paused): A Telegram bot in Python with inline buttons, templates and per-user settings, with SQLite locally and PostgreSQL in the cloud, Docker files and a GitHub Actions workflow. Scheduled messages are still in development. The project is stopped.
 
-*Technology stack: to be enriched from source document.*
+### Earlier work
 
-### Power Actions.ps1
-<!-- graphify-evidence-id: 6b9106197b95 -->
+*From work documents that predate the project repositories; no public page to link.*
 
-- **Source**: `Power Actions.ps1`
-- **Graph community**: 54
-
-﻿# Power Actions – Restart Explorer, Restart, Shutdown, Logoff, Sleep, Hibernate Host: silent Category: Post Options: Restart Explorer; Restart PC; Shutdown PC; Log off; Sleep; Hibernate param([
-
-*Technology stack: to be enriched from source document.*
-
+- (2024-2026) I automated the entry of service orders from a customer's portal into the ERP: a request wizard that loads the customer's work lists, a wrapper that creates sales orders, and service reports.

@@ -1,32 +1,46 @@
-# Documentación de competencias
+# Competencias
 
-Esta base de conocimiento documenta competencias técnicas, competencias transversales, capacidades y responsabilidades operativas. Cada página de capacidad técnica sigue una estructura fija: **Overview**, **Technologies & tools**, **Responsibilities & operational scope**, **Projects & evidence**.
+Este sitio recoge lo que sé hacer, competencia por competencia, y para cada una los proyectos en los que se puede comprobar: trabajo en la empresa, proyectos personales y estudios. Cada proyecto lleva a su página en el [sitio de proyectos](https://alesop95.github.io/projects/), con contexto, rol, tecnologías y resultados. Las páginas se generan a partir del mismo mapa que relaciona cada proyecto con las competencias que demuestra, por lo que cambian cuando cambian los proyectos.
 
-| Dominio | Capacidades |
-|--------|-------------|
-| [Infraestructura](technical/infrastructure/infrastructure-virtualization.md) | Virtualización, Redes, Copias de seguridad y recuperación |
-| [Seguridad](technical/security/cybersecurity-it-governance.md) | Ciberseguridad, Protección de datos |
-| [Cloud](technical/cloud/cloud-platforms-services.md) | Plataformas y servicios en la nube |
-| [Ingeniería de software](technical/software-engineering/fullstack-development-devops.md) | Full-Stack, LLM, ERP, Automatización, DevOps |
-| [Datos](technical/data/data-management-analytics-reporting.md) | Gestión de datos, Analítica e informes |
-| [Operaciones TI](technical/it-operations/system-administration.md) | Administración de sistemas, Soporte, Licencias, Facturación |
-| [Dirección](technical/management/leadership-management.md) | Liderazgo, Planificación de proyectos, Documentación, Calidad |
----
+## Infraestructura y nube
 
-**[Competencias transversales](soft/index.md)** cubre el trabajo en equipo, la comunicación, el liderazgo y otras competencias transversales, separadas de las capacidades técnicas anteriores.
+- [Diseño y seguridad de redes](technical/infrastructure/networking-engineering-security.md): 2 proyectos
+- [Infraestructura y virtualización](technical/infrastructure/infrastructure-virtualization.md): 8 proyectos
+- [Copias de seguridad, almacenamiento y recuperación ante desastres](technical/infrastructure/backup-disaster-recovery.md): 5 proyectos
+- [Plataformas y servicios en la nube](technical/cloud/cloud-platforms-services.md): 5 proyectos
 
-**[Grafo de conocimiento de competencias](graphify-out/graph.html)** visualiza de forma interactiva las relaciones entre capacidades, generada automáticamente con graphify.
+## Seguridad
 
-## El puesto en síntesis
+- [Ciberseguridad y gobierno de TI](technical/security/cybersecurity-it-governance.md): 5 proyectos
+- [Protección de datos, pruebas digitales y criptografía](technical/security/data-protection-cryptography.md): 12 proyectos
+- [Bastionado de sistemas y aplicaciones](technical/security/system-application-hardening.md): 9 proyectos
 
-Diseña, implementa y gobierna las medidas técnicas y organizativas necesarias para proteger el patrimonio informativo, incluidos los procedimientos de seguridad, la gestión de incidentes y la continuidad del negocio en el ámbito informático.
+## Operaciones de TI
 
-Coordina el equipo de TI y desempeña un papel estratégico en la definición y ejecución de la hoja de ruta tecnológica de la empresa. Asume la responsabilidad plena de la infraestructura informática y de las actividades de desarrollo de software, con especial atención a las soluciones SaaS, garantizando la adopción de prácticas actualizadas de ciberseguridad.
+- [Administración de sistemas y diagnóstico de averías](technical/it-operations/system-administration.md): 4 proyectos
+- [Administración de Microsoft 365](technical/it-operations/microsoft-365-business.md): 3 proyectos
+- [Monitorización, registros y gestión de endpoints](technical/it-operations/monitoring-endpoint-management.md): 4 proyectos
 
-Actúa como administrador de sistemas y responsable de seguridad de toda la infraestructura de TI, desde el diseño y la operación de redes estructuradas (LAN, WAN, VPN, VLAN, cortafuegos) hasta la configuración y el mantenimiento de servidores físicos y virtuales, y la aplicación de las políticas de copia de seguridad y recuperación ante desastres.
+## Ingeniería de software
 
-Garantiza el cumplimiento de ISO/IEC 27001 y del RGPD, y supervisa la adopción de las herramientas de protección (EDR, antimalware, seguridad de puestos de trabajo).
+- [Desarrollo full-stack](technical/software-engineering/fullstack-development-devops.md): 9 proyectos
+- [Pruebas, CI/CD y despliegue](technical/software-engineering/devops.md): 10 proyectos
+- [LLM e inteligencia artificial generativa](technical/software-engineering/llms-generative-ai.md): 9 proyectos
+- [Ingeniería y gobierno de agentes de IA](technical/software-engineering/ai-agent-engineering.md): 2 proyectos
+- [ERP y aplicaciones de gestión](technical/software-engineering/erp-business-applications.md): 5 proyectos
+- [Automatización de flujos e integración de API](technical/software-engineering/workflow-automation-api-integration.md): 6 proyectos
 
-Es responsable de la gobernanza de TI, de la gestión de proveedores y de la integración de ERP y aplicaciones de gestión, contribuyendo a la resiliencia y a la eficiencia de los procesos corporativos.
+## Datos
 
-Apoya a la dirección en la definición de la estrategia informática y de la transformación digital, con competencia transversal en redes, desarrollo de software, inteligencia artificial, virtualización y nube. Contribuye activamente a la creación y al mantenimiento de documentación técnica estructurada, reconocida como un activo industrial estratégico porque fija el estado del arte, las configuraciones implementadas y las decisiones técnicas adoptadas o previstas.
+- [Ingeniería de datos, análisis e informes](technical/data/data-management-analytics-reporting.md): 15 proyectos
+
+## Audio, sistemas embebidos y hardware
+
+- [Audio, acústica y DSP](technical/audio-embedded/audio-acoustics-dsp.md): 8 proyectos
+- [Sistemas embebidos, hardware e ingeniería inversa](technical/audio-embedded/embedded-hardware-reverse-engineering.md): 7 proyectos
+
+## Gestión y documentación
+
+- [Documentación técnica y arquitectura del conocimiento](technical/management/technical-knowledge-architecture.md): 10 proyectos
+- [Liderazgo de TI y gestión de proveedores](technical/management/leadership-management.md): 5 proyectos
+- [Planificación y ejecución de proyectos](technical/management/project-planning-scheduling.md): 4 proyectos

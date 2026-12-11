@@ -1,0 +1,19 @@
+{
+  "id": "infra-net",
+  "intro": {
+    "en": "At work I am the technical owner of the network: I decide the changes and apply them myself or with the support provider. I split the LAN into VLANs for staff, guests and telephony, replaced the access points with cloud-managed Wi-Fi 7 models, and administer the site firewall.\n\nI also follow the IPsec link to an external datacenter. The topology lives in a versioned JSON file that generates the network map and the drift checks against device snapshots. The documentation is written with AI agents under my control.\n\nOutside work I designed a segmented home network with OPNsense and 802.1Q VLANs. That one is design only: the firewall has its operating system installed, but the network is not configured yet.",
+    "it": "In azienda sono il responsabile tecnico della rete: decido le modifiche e le applico io, oppure con il fornitore di assistenza. Ho segmentato la LAN in VLAN per staff, ospiti e fonia, ho sostituito gli access point con modelli Wi-Fi 7 gestiti da cloud e amministro il firewall di sede.\n\nSeguo anche il collegamento IPsec con un datacenter esterno. La topologia sta in un file JSON versionato, da cui si generano la mappa di rete e le verifiche di deriva contro gli snapshot degli apparati. La documentazione è scritta con agenti di IA sotto il mio controllo.\n\nFuori dal lavoro ho progettato una rete domestica segmentata con OPNsense e VLAN 802.1Q. Quella è solo progettazione: il firewall ha il sistema operativo installato, ma la rete non è ancora configurata.",
+    "es": "En el trabajo soy el responsable técnico de la red: decido los cambios y los aplico yo mismo o con el proveedor de soporte. Segmenté la LAN en VLAN para personal, invitados y telefonía, sustituí los puntos de acceso por modelos Wi-Fi 7 gestionados desde la nube y administro el firewall de la sede.\n\nTambién sigo el enlace IPsec con un centro de datos externo. La topología vive en un archivo JSON versionado, del que se generan el mapa de red y las comprobaciones de desviación frente a las instantáneas de los equipos. La documentación se escribe con agentes de IA bajo mi control.\n\nFuera del trabajo diseñé una red doméstica segmentada con OPNsense y VLAN 802.1Q. Eso es solo diseño: el firewall tiene el sistema operativo instalado, pero la red aún no está configurada."
+  },
+  "strumenti": [
+    "VLAN 802.1Q",
+    "OPNsense",
+    "IPsec",
+    "firewall",
+    "cloud-managed Wi-Fi 7",
+    "PowerShell",
+    "Python",
+    "JSON",
+    "Markdown"
+  ]
+}

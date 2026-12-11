@@ -1,33 +1,29 @@
-# Leadership, Management & Cross-Cutting Responsibilities
+# IT Leadership & Vendor Management
 
-## Overview
+I am the IT Manager of a language services company. I am the technical owner of the network and the infrastructure, the person who decides and approves changes, and the point of contact with external providers and with management. The documentation of that role is in the projects below, not in a team organization chart.
 
-Strategic leadership of the IT function, covering budget ownership, vendor and procurement management, IT roadmap definition aligned with business growth, and technical consultancy with formal validation responsibility. Includes hands-on capability to restructure entire IT infrastructures from near-failure conditions back to operational stability.
+In software projects I work with colleague developers. On the customer-facing translation portal the application design belongs to a colleague, and my part is security, maintenance, release and the project's documentation and governance. On the commercial data analysis I am the lead developer with one colleague, and I review the pull requests.
 
-## Technologies & tools
+Where a provider is involved I decide scope and order of steps myself and involve the provider only when the supply changes. I use AI agents for drafting under written rules, and every commit and every configuration change stays under my approval.
 
-*Cross-cutting role: leadership and management responsibilities span the full technology stack documented in the other Capability pages. Specific tooling depends on the initiative or decision under evaluation.*
+## Tools and technologies
 
-## Responsibilities & operational scope
+Git, GitHub pull requests, Architecture Decision Records, Markdown, ISO/IEC 27001, Proxmox VE, Odoo, Python, TypeScript.
 
-- IT budget management with compliance to global security and privacy standards
-- Translation of business requirements into scalable, cost-effective technical solutions
-- Support to business decisions through periodic reports and technical analyses
-- Complete restructuring of IT infrastructures in near-failure conditions
-- Coordination and leadership of IT activities and personnel
-- Definition and proposal of corporate IT strategy
-- Introduction of technological improvements and new solutions to maximize business efficiency
-- Full autonomy in work organization, task scheduling, and priority change management
-- Technical consultancy and formal technical validation supporting business decisions, with full responsibility on outcomes
-- Data analysis to generate actionable insights and recommendations
-- Collaboration with clients to analyze operational processes and recommend solutions
-- Definition, creation, and implementation of an IT roadmap supporting business growth
-- Vendor relationship management, including co-management arrangements
-- Hardware/software contract management and procurement: requirements studies, technical analysis, validations
-- Optimization across cost, quality, and international support dimensions
-- Negotiation of vendor and licensing agreements
-- Agile and DevOps methodology fluency at organizational level
+## Where it shows
 
-## Projects & evidence
+### At work
 
-*Project entries are populated automatically from anonymized project documentation. None yet.*
+*Company projects are described without names of the company, its customers or suppliers.*
+
+- [Software license migration and lifecycle management](https://alesop95.github.io/projects/en/company/software-license-lifecycle-management/) (01/2025 - 03/2025): I led a license manager migration with one part-time colleague. I decided the order of steps, the checks and the license scope; the provider was involved only for activations.
+- [Impact analysis and integrations on the company ERP](https://alesop95.github.io/projects/en/company/erp-integration-impact-analysis/) (05/2025 - ongoing): I am the technical contact for the external development supplier: I scope requests, review what is delivered and decide what reaches production.
+- [Scenia®: multilingual SaaS portal for a translation service](https://alesop95.github.io/projects/en/company/translation-service-portal/) (10/2024 - ongoing): I follow this team product as its IT Manager. The architecture and most of the code are by a colleague, and my focus is security, release and project governance.
+- [Commercial data analysis from two management systems and email, with leads for the CRM](https://alesop95.github.io/projects/en/company/commercial-data-analysis-leads/) (11/2026 - ongoing): I own the architecture and the data rules, and I review the pull requests of a colleague who wrote the business SQL views. Releases go out with file fingerprints and the commit on the server.
+- [Corporate network design and documentation](https://alesop95.github.io/projects/en/company/network-infrastructure-documentation/) (10/2024 - ongoing; documentation repository since 06/2026): I am the sole technical owner and decision maker of the company network: I apply or approve every change, work with providers and report to management. AI agents drafted much of the text under written rules.
+
+### Earlier work
+
+*From work documents that predate the project repositories; no public page to link.*
+
+- (2025-2026) I coordinated work with the external ERP development partner through its ticketing portal, with separate test and production instances and a review step before each change reaches users.

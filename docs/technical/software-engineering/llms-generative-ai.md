@@ -1,75 +1,35 @@
 # LLMs & Generative AI
 
-## Overview
+I work with language models as components of working software, in the company where I am IT Manager and in personal projects. At work I built and measured local setups: an internal assistant that answers on company documents without sending them to external services, a translation quality checker that runs a local model first and an API model as a reserve, and a GPU benchmark with a whitepaper.
 
-Technical leadership on custom LLM and generative-AI projects spanning RAG pipeline design, multi-LLM orchestration, prompt engineering, and fine-tuning with proprietary datasets. Covers atomic translation-unit management for XLIFF/TMX workflows, vector storage operations, and compliance/governance around data ownership and per-client separation.
+In personal projects I use models through retrieval, tool servers (MCP) and local transcription pipelines, and I build with Claude Code every day. The level is applied engineering: I design the pipeline, the data boundaries and the measurements. Some of this work is still in test or stopped, and I say so on each page. I do not train models.
 
-## Technologies & tools
+## Tools and technologies
 
-- **Ollama**: self-hosted LLM runtime on Ubuntu
-- **Zep**: on-premise vector store and knowledge graph
-- **Qdrant**: vector storage with snapshot management
-- **Cheshire Cat**: AI agent customization framework
-- **n8n**: workflow automation integrated with LLM pipelines
-- **TypeScript**: frontend integration layer with LLM backends
-- Custom REST API orchestration for proprietary LLM engine
-- **XLIFF**, **TMX**, **JSON**: translation industry document formats with bidirectional conversion
+Ollama, Anthropic API, Claude Code, Qdrant, bge-m3, n8n, Model Context Protocol (MCP), WhisperX, SQLite FTS5, FastAPI, Python, spaCy, LaTeX, NVIDIA CUDA.
 
-## Responsibilities & operational scope
+## Where it shows
 
-- Technical lead role on custom LLM and generative-AI projects
-- Prompt engineering across AI-powered systems and AI-generated task pipelines
-- Use of proprietary datasets (translation memories in TMX/XLIFF) for fine-tuning
-- Benchmark creation on XLIFF input/output flows
-- Custom RAG pipeline design, traditional fine-tuning, and vector storage snapshot management (Qdrant)
-- Embedding optimization and segment filtering
-- Differentiation of fixed versus temporary knowledge
-- Priority and weighting mechanisms to influence document selection within RAG
-- Atomic management of Translation Units (TUs) with unique IDs: sentence- and paragraph-level segmentation, 100% match and fuzzy match handling in XLIFF files
-- Multi-LLM environment orchestration
-- RESTful API orchestration with proprietary routes for a custom LLM engine
-- Bidirectional document conversion between JSON and XLIFF
-- Customization of AI agents and LLM models for business tasks (e.g. Cheshire Cat)
-- Compliance and governance: data ownership, ethical compliance, data separation per client and per industry sector
+### At work
 
-## Projects & evidence
+*Company projects are described without names of the company, its customers or suppliers.*
 
-### Project: Zep + Ollama Self-Hosted Knowledge Management System (Ongoing)
+- [Assisted filling of security and privacy questionnaires and a company document base](https://alesop95.github.io/projects/en/company/security-questionnaire-compiler/) (08/2026 - ongoing): A tool that fills in customer security questionnaires from a base of validated answers. The matching is deterministic, and local models are used only for semantic search. Customer data stays outside the repository. The LLM share of the work is small.
+- [Benchmark of local language models on a GPU, with a whitepaper](https://alesop95.github.io/projects/en/company/local-llm-benchmark/) (10/2026 - paused since early November 2026): I designed a reproducible benchmark of open source models on a 16 GB consumer GPU, with load and thermal tests and a LaTeX whitepaper. Each run keeps configuration and file hashes. The project is stopped after this phase.
+- [Internal generative artificial intelligence platform](https://alesop95.github.io/projects/en/company/internal-generative-ai-platform/) (03/2025 - ongoing): I built an internal RAG chat on company documents, with Ollama on a dedicated GPU and Qdrant, so documents stay on the internal network. An MCP server for department tools exists only in a test environment, not in production.
+- [Translation quality verification with local and API-based LLMs](https://alesop95.github.io/projects/en/company/translation-qa-verifier/) (10/2026 - ongoing): A shared web app: project managers upload a translation export and get an Excel report from a model judging segment batches. A local model is primary; the API model is a reserve, never used on confidential projects. Part of the code is by another author.
+- [Commercial data analysis from two management systems and email, with leads for the CRM](https://alesop95.github.io/projects/en/company/commercial-data-analysis-leads/) (11/2026 - ongoing): In a data pipeline I use a local language model to measure similarity between customers and to classify sectors. The model is one step among deterministic ETL steps, and the data never leaves a dedicated server. I develop it with one colleague.
 
-Leading the design and implementation of a self-hosted RAG (Retrieval- Augmented Generation) knowledge management and helpdesk system using Zep and Ollama on Ubuntu servers. The project integrates a complex corpus of approximately 3,000 pages of hand-authored documentation, structured across nine hierarchical levels with embedded hyperlinks spanning multiple IT domains, including server architecture, cybersecurity, IT governance, internal ticketing systems, onboarding procedures, and internal development workflows.
+### Personal projects
 
-Key responsibilities include configuring Zep as an on-premise vector store and knowledge graph, orchestrating document ingestion, embedding, and semantic search; integrating Zep with TypeScript frontends and n8n workflows for automated query handling; managing context assembly for LLM-driven responses; and ensuring persistence of conversations and knowledge updates. The architecture enables secure, low-latency internal helpdesk operations while maintaining full control over sensitive corporate data.
+- [legal-consultant](https://alesop95.github.io/projects/en/personal/legal-consultant/) (06/2026 - ongoing): A local MCP server that lets Claude Desktop search Italian law, with BM25 full-text search on SQLite and a one-click installer. I wrote it alone, with Claude Code. The case-law integration was studied but not built, and the tool is informational.
+- [local-audio-transcriptor](https://alesop95.github.io/projects/en/personal/local-audio-transcriptor/) (06/2026 - 07/2026, paused): An offline tool that turns audio and video into searchable text with WhisperX, adds Q&A with citations and summaries through a local model on Ollama, and translates subtitles offline. Semantic retrieval is not built. The project is stopped.
+- [lettore-doc](https://alesop95.github.io/projects/en/personal/lettore-doc/) (05/2026 - ongoing): A pipeline that turns local documents into a private knowledge graph and anonymized evidence for the public skills taxonomy. Deterministic scripts do most of the work; the model step is graph extraction with graphify in Claude Code, followed by human review.
+- [template-claude-developing](https://alesop95.github.io/projects/en/personal/template-claude-developing/) (06/2026 - ongoing): I use Claude Code and Codex daily across about thirty repositories, and this template is where I recorded what works: instruction budgets, model routing by task, local models on machines without a GPU. It is about working with models, not building them.
 
-The project demonstrates advanced skills in enterprise knowledge management, vector database design, self-hosted LLM integration, and end-to-end automation pipelines, applied to a highly complex and manually curated knowledge base.
+### Earlier work
 
-*Technology stack: Ubuntu, Zep, Ollama, Qdrant, TypeScript, n8n.*
+*From work documents that predate the project repositories; no public page to link.*
 
-### TransTools Multiple Replace - Configure Entire Document and Replace All
-<!-- graphify-evidence-id: e79951e0d470 -->
-
-- **Source**: `rimuovi_a_capo_Transtools(3).png`
-- **Graph community**: 18
-
-*Evidence text to be enriched from source document.*
-
-*Technology stack: to be enriched from source document.*
-
-### Translation Unit (TU)
-<!-- graphify-evidence-id: 83aae51c1eb1 -->
-
-- **Source**: `[HOSTNAME_8].md`
-- **Graph community**: 0
-
-Questa traduzione salvata me la ritrova in memoria come 100% perché quando io confermo questa coppia segmenti (source-target) va ad aggiungersi al database della mia memoria di traduzione come “transl
-
-*Technology stack: to be enriched from source document.*
-
-### TMX (Translation Memory eXchange)
-<!-- graphify-evidence-id: 7f182cf2ad16 -->
-
-- **Source**: `[HOSTNAME_8].md`
-- **Graph community**: 0
-
-Tra cui anche il formato TMX (Translation Memory eXchange). Funziona anche come plugin in Trados. Se ad esempio (come mostra nel video) ho un glossario in Excel, con aggettivi e rispettive traduzioni
-
-*Technology stack: to be enriched from source document.*
+- (2025-2026) I designed a reproducible benchmark for a conversational RAG assistant, with quantitative and qualitative metrics, three model and hardware set-ups, and local inference with Ollama so that data stays on our own servers.
+- (2025) I wrote a procedure to self-host open-source language models on our own hardware, covering installation, quantized models, GPU support, and the privacy and cost reasons against pay-per-use cloud services.

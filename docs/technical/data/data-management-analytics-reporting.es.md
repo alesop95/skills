@@ -1,0 +1,37 @@
+# Ingeniería de datos, análisis e informes
+
+En la empresa construyo pipelines de datos. La principal es un ETL en un servidor dedicado que reúne en un único almacén analítico los datos comerciales de dos sistemas de gestión y de algunos buzones, con vistas SQL comunes y archivos de leads preparados para el CRM. La desarrollo con un compañero: yo me ocupé de la arquitectura, los extractores de solo lectura, el formato común y el despliegue. También escribí scripts de Python que preparan material a traducir y una pipeline que rellena cuestionarios de seguridad desde una base de pares pregunta-respuesta.
+
+En proyectos personales uso las mismas herramientas con otros datos: formatos binarios de guardado con checksums, series de observaciones leídas con OCR local, un índice de texto completo en SQLite sobre derecho italiano, libros de Excel con fórmulas vivas. En mis estudios hice estadística sobre valoraciones de escucha (ANOVA, regresión, regresión de vectores de soporte). Mis datos caben en una sola máquina: no he trabajado con plataformas distribuidas.
+
+## Herramientas y tecnologías
+
+Python, DuckDB, SQL, Parquet, SQLite (FTS5), openpyxl, Excel, Odoo (XML-RPC), Microsoft Graph, PostgreSQL, spaCy, NLTK, RapidOCR, TypeScript, MATLAB, Ollama.
+
+## Dónde se ve
+
+### En la empresa
+
+*Los proyectos de empresa se describen sin los nombres de la empresa, sus clientes ni sus proveedores.*
+
+- [Análisis de datos comerciales de dos sistemas de gestión y del correo, con leads para el CRM](https://alesop95.github.io/projects/es/company/commercial-data-analysis-leads/) (11/2026 - en curso): ETL desde dos sistemas de gestión y el correo hacia DuckDB y Parquet, con un archivo de vistas SQL para ambas fuentes y un archivo de importación de leads asignados para el CRM, por ahora cargado solo en una instancia de prueba. Desarrollado con un compañero, que escribió las vistas de negocio.
+- [Benchmark de modelos de lenguaje locales en GPU, con whitepaper](https://alesop95.github.io/projects/es/company/local-llm-benchmark/) (10/2026 - en pausa desde principios de noviembre de 2026): Un benchmark de modelos de lenguaje abiertos en una GPU de consumo, con el diseño experimental escrito antes de medir y cada prueba conservando configuración, fuentes y huellas de archivos para repetirla. Soy el autor principal de la fase actual; parado.
+- [Cumplimentación asistida de cuestionarios de seguridad y privacidad y base documental de la empresa](https://alesop95.github.io/projects/es/company/security-questionnaire-compiler/) (08/2026 - en curso): Una pipeline de Python que lee cuestionarios de Excel y Word, busca respuestas en una base de pares pregunta-respuesta con un motor de coincidencia léxica escrito por mí y rellena el archivo conservando su formato. Soy el único desarrollador.
+- [Automatizaciones para la producción lingüística](https://alesop95.github.io/projects/es/company/translation-production-automation/) (10/2024 - en curso): Scripts de Python que extraen texto de HTML, PDF, XML, Word y Excel, reducen memorias de traducción a muestra y extraen n-gramas con spaCy y NLTK. Usados en proyectos de 2024 y 2025, hoy sin desarrollo; una parte es de una compañera.
+
+### Proyectos personales
+
+- [e-scooter-diagnosys](https://alesop95.github.io/projects/es/personal/e-scooter-diagnosys/) (07/2025 - en curso): Trece meses de observaciones convertidos en series comparables, razonadas por número de serie de las baterías. Un lector OCR local reprodujo la transcripción manual en 834 de 885 valores en la cuarta ventana, y un comando regenera gráficos y tablas con ocho controles de coherencia.
+- [fiscal-toolkit](https://alesop95.github.io/projects/es/personal/fiscal-toolkit/) (07/2026 - en curso): Un cálculo determinista del bruto al neto en el que cada partida lleva su parámetro y su norma de origen. Los parámetros se versionan por año fiscal y se contrastan con la ley. La comparación con el trabajo autónomo aún no está implementada. Autor único.
+- [lettore-doc](https://alesop95.github.io/projects/es/personal/lettore-doc/) (05/2026 - en curso): Una pipeline de scripts de Python para análisis por niveles, extracción de entidades con regex y NER local de spaCy, grafo y clasificación, con una puerta que retira restos sensibles antes de exportar. Alimenta la taxonomía de competencias de este sitio. Único desarrollador.
+- [pok-collecting_update_collection](https://alesop95.github.io/projects/es/personal/pok-collecting-update-collection/) (05/2026 - 06/2026, en pausa): Un script que trata un libro de Excel como fuente de verdad, lee precios de una API REST, guarda en SQLite un histórico de solo adición y asocia las hojas con el catálogo por fuzzy matching. Parado; el código se produjo con un asistente.
+- [real-estate](https://alesop95.github.io/projects/es/personal/real-estate/) (08/2026 - en curso): Un motor de Python que produce un libro de Excel con fórmulas vivas y una simulación de riesgo de mil extracciones con semilla declarada, escritas como valores fijos para que sea reproducible. Cada parámetro fiscal cita fuente y fecha de verificación. Autor único.
+- [crosswords](https://alesop95.github.io/projects/es/personal/crosswords/) (07/2026, finalizado): Un diccionario de unas 350.000 entradas generado a partir de un léxico morfológico público y ponderado con frecuencias de corpus, para que el resolvedor prefiera las palabras comunes. Una tarea de datos pequeña dentro de una aplicación de navegador; autor único.
+- [feature-based_characterization_loudspeakers](https://alesop95.github.io/projects/es/personal/feature-based-characterization-loudspeakers/) (01/2020 - 02/2020, finalizado): La estadística de la tesis de máster: valoraciones de quince oyentes ponderadas con STATIS, trece descriptores espectrales por driver, regresión lineal, stepwise y de vectores de soporte con selección ReliefF, y ANOVA en MATLAB y Python. Escribí toda la pipeline.
+- [legal-consultant](https://alesop95.github.io/projects/es/personal/legal-consultant/) (06/2026 - en curso): Un índice de texto completo SQLite FTS5 con ranking BM25 sobre la normativa italiana. Una auditoría mostró muchos actos ausentes; completé las lagunas desde la API oficial de datos abiertos y añadí un control de actos ausentes. Uno sigue sin estar en la fuente.
+- [retrogame-mod-pok-dev](https://alesop95.github.io/projects/es/personal/retrogame-mod-pok-dev/) (08/2026 - en curso): Una referencia byte a byte de los formatos de guardado de las tres primeras generaciones, con checksums y cifrado, y una biblioteca de Python que los lee y escribe con pruebas de simetría. Un guardado corrupto se reparó y se verificó releyéndolo. Autor único.
+- [trader-bot](https://alesop95.github.io/projects/es/personal/trader-bot/) (06/2026, en pausa): Un bot de trading con persistencia en PostgreSQL, migraciones y métricas de Prometheus, con el backtesting fuera del contenedor de producción. Nunca se puso en funcionamiento, así que no hay resultados de trading: la página muestra la infraestructura de datos, no un análisis.
+
+### Estudios
+
+- [Channel Estimation and Equalization for MIMO Systems](https://alesop95.github.io/projects/es/academic/channel-estimation-mimo/) (2017): Un proyecto de curso sobre un esquema matricial para la estimación y ecualización del canal en sistemas MIMO, realizado durante el máster. La página da pocos detalles: muestra procesamiento estadístico de señales solo a nivel de estudio.

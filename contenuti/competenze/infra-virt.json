@@ -1,0 +1,25 @@
+{
+  "id": "infra-virt",
+  "intro": {
+    "en": "At work I administer the Proxmox VE node that hosts the virtual machines of our internal services. In early 2025 I moved the services that ran on the old virtualization host to the new one: the license manager and the time-and-attendance software, rebuilt on Windows Server 2022. In 2026 I rebuilt a legacy management application, used as a historical archive, on a supported system.\n\nFor newer services I use Docker Compose behind a reverse proxy: a project management platform, the company website, a billing application and an internal assistant whose model runs on a dedicated GPU. I also produce infrastructure snapshots through the Proxmox REST API.\n\nThis is system administration on a small company infrastructure, not large-scale platform engineering.",
+    "it": "In azienda amministro il nodo Proxmox VE che ospita le macchine virtuali dei servizi interni. All'inizio del 2025 ho spostato sul nuovo host i servizi che giravano sul vecchio virtualizzatore: il gestore di licenze e il software di rilevazione presenze, ricostruiti su Windows Server 2022. Nel 2026 ho ricostruito su un sistema supportato un gestionale storico usato come archivio.\n\nPer i servizi più recenti uso Docker Compose dietro un reverse proxy: una piattaforma di project management, il sito aziendale, un'applicazione di fatturazione e un assistente interno il cui modello gira su una GPU dedicata. Produco anche snapshot dell'infrastruttura tramite l'API REST di Proxmox.\n\nÈ lavoro da sistemista su un'infrastruttura aziendale piccola, non ingegneria di piattaforma su larga scala.",
+    "es": "En el trabajo administro el nodo Proxmox VE que aloja las máquinas virtuales de los servicios internos. A principios de 2025 pasé al nuevo host los servicios que corrían en el antiguo virtualizador: el gestor de licencias y el software de control de asistencia, reconstruidos sobre Windows Server 2022. En 2026 reconstruí sobre un sistema con soporte una aplicación de gestión histórica usada como archivo.\n\nPara los servicios más recientes uso Docker Compose detrás de un proxy inverso: una plataforma de gestión de proyectos, el sitio web de la empresa, una aplicación de facturación y un asistente interno cuyo modelo corre en una GPU dedicada. También genero instantáneas de la infraestructura mediante la API REST de Proxmox.\n\nEs trabajo de sistemas en una infraestructura empresarial pequeña, no ingeniería de plataformas a gran escala."
+  },
+  "strumenti": [
+    "Proxmox VE",
+    "Docker Compose",
+    "Docker",
+    "Ubuntu Server 24.04",
+    "Windows Server 2022",
+    "VMware vSphere",
+    "Nginx",
+    "Caddy",
+    "systemd",
+    "IIS",
+    "MariaDB",
+    "PostgreSQL",
+    "Ollama",
+    "PowerShell",
+    "Proxmox REST API"
+  ]
+}

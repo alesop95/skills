@@ -1,0 +1,26 @@
+{
+ "id": "audio",
+ "intro": {
+  "en": "My background is in electronic engineering (bachelor's) and telecommunications engineering (master's), with a master's thesis on predicting how a loudspeaker is perceived from objective measurements. In a music production course I did sound design and audio post-production for a TV spot, and I built a VST3 plugin and a browser synthesizer in group projects.\n\nToday audio is a personal interest, not my job. I am designing a pair of two-way studio monitors for a room that cannot be treated: the room model, the electroacoustic simulation and the DSP tooling exist, but no measurement or construction has been done yet. I also wrote tools that analyse the audio path of a phone and a local transcription tool built on existing speech models, and I documented the reverse engineering of a headphone amplifier with a USB DAC. I have not worked on audio in a professional setting.",
+  "it": "La mia formazione è in ingegneria elettronica (triennale) e in ingegneria delle telecomunicazioni (magistrale), con una tesi magistrale sulla previsione della percezione di un altoparlante dalle misure oggettive. In un corso di music production ho fatto sound design e post-produzione audio di uno spot televisivo, e in progetti di gruppo ho realizzato un plugin VST3 e un sintetizzatore nel browser.\n\nOggi l'audio è un interesse personale, non il mio lavoro. Sto progettando una coppia di monitor da studio a due vie per una stanza non trattabile: il modello della stanza, la simulazione elettroacustica e gli strumenti DSP esistono, ma non è ancora stata fatta nessuna misura né costruzione. Ho scritto anche strumenti che analizzano il percorso audio di un telefono e uno strumento di trascrizione locale basato su modelli vocali esistenti, e ho documentato il reverse engineering di un amplificatore per cuffie con DAC USB. Non ho lavorato sull'audio in un contesto professionale.",
+  "es": "Mi formación es en ingeniería electrónica (grado) e ingeniería de telecomunicaciones (máster), con una tesis de máster sobre la predicción de cómo se percibe un altavoz a partir de medidas objetivas. En un curso de música hice diseño sonoro y postproducción de audio de un anuncio de televisión, y en proyectos de grupo realicé un plugin VST3 y un sintetizador en el navegador.\n\nHoy el audio es un interés personal, no mi trabajo. Estoy diseñando un par de monitores de estudio de dos vías para una sala que no se puede tratar: el modelo de la sala, la simulación electroacústica y las herramientas de DSP existen, pero aún no se ha hecho ninguna medición ni construcción. También escribí herramientas que analizan la ruta de audio de un teléfono y una herramienta de transcripción local basada en modelos de voz existentes, y documenté la ingeniería inversa de un amplificador de auriculares con DAC USB. No he trabajado con audio."
+ },
+ "strumenti": [
+  "MATLAB",
+  "REW",
+  "GNU Octave (MATAA)",
+  "VituixCAD",
+  "Akabak",
+  "CamillaDSP",
+  "JUCE",
+  "C++",
+  "Web Audio API",
+  "Reaper (OSC)",
+  "Python (SciPy)",
+  "WhisperX",
+  "ffmpeg",
+  "SPICE",
+  "Ardour",
+  "FreeCAD"
+ ]
+}

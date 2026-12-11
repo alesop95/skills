@@ -1,0 +1,28 @@
+{
+ "id": "sw-full",
+ "intro": {
+  "en": "I build web applications end to end: data model, backend, interface, authentication and deployment. My main stack is TypeScript with Next.js and React, Prisma on PostgreSQL, Node.js with Fastify, and Python with FastAPI; for small personal products I also use Firebase and static sites.\n\nAt work I design and write full-stack tools for the company: an IT asset and ISO/IEC 27001 compliance portal, a translation quality checker and an internal generative AI assistant. On Scenia, the company's customer portal, the application structure is my colleague's work; my part is security, the Python backend middleware, release and domain decisions on the ERP integration.\n\nOutside work I maintain several personal products, from a wedding web app to a civic participation platform. Some are stopped or not yet in production, and I say so in each page.",
+  "it": "Costruisco applicazioni web dall'inizio alla fine: modello dati, backend, interfaccia, autenticazione e rilascio. Lo stack principale è TypeScript con Next.js e React, Prisma su PostgreSQL, Node.js con Fastify e Python con FastAPI; per i piccoli prodotti personali uso anche Firebase e i siti statici.\n\nIn azienda progetto e scrivo strumenti full-stack: un portale di gestione degli asset IT e della conformità ISO/IEC 27001, un verificatore di qualità delle traduzioni e un assistente interno di intelligenza artificiale generativa. Su Scenia, il portale clienti dell'azienda, l'impianto applicativo è del collega; il mio contributo è la sicurezza, il middleware del backend Python, il rilascio e le decisioni di dominio sull'integrazione con il gestionale.\n\nFuori dal lavoro mantengo diversi prodotti personali, da un'app web per un matrimonio a una piattaforma di partecipazione civica. Alcuni sono fermi o non ancora in produzione, e ogni pagina lo dice.",
+  "es": "Construyo aplicaciones web de principio a fin: modelo de datos, backend, interfaz, autenticación y despliegue. Mi stack principal es TypeScript con Next.js y React, Prisma sobre PostgreSQL, Node.js con Fastify y Python con FastAPI; para los productos personales pequeños uso también Firebase y sitios estáticos.\n\nEn la empresa diseño y escribo herramientas full-stack: un portal de gestión de activos de TI y conformidad ISO/IEC 27001, un verificador de calidad de traducciones y un asistente interno de inteligencia artificial generativa. En Scenia, el portal de clientes de la empresa, la estructura de la aplicación es obra de mi compañero; mi parte es la seguridad, el middleware del backend en Python, el despliegue y las decisiones de dominio sobre la integración con el ERP.\n\nFuera del trabajo mantengo varios productos personales, desde una aplicación web para una boda hasta una plataforma de participación cívica. Algunos están parados o aún no están en producción, y cada página lo indica."
+ },
+ "strumenti": [
+  "TypeScript",
+  "Next.js",
+  "React",
+  "Node.js",
+  "Prisma",
+  "PostgreSQL",
+  "Python",
+  "FastAPI",
+  "Fastify",
+  "Firebase",
+  "Tailwind CSS",
+  "Zod",
+  "Auth.js",
+  "Keycloak",
+  "Vite",
+  "Playwright",
+  "Vitest",
+  "MariaDB"
+ ]
+}

@@ -1,19 +1,31 @@
-# DevOps
+# Testing, CI/CD & Release Engineering
 
-## Overview
+I set up tests, continuous integration and repeatable releases for the software I write. In personal projects I use GitHub Actions pipelines, unit and end-to-end tests with Vitest and Playwright, containers with Docker, and infrastructure described as code with Terraform.
 
-DevOps practices applied to internal SaaS development and IT operations, covering CI/CD pipelines, containerization, infrastructure automation, and the bridging of development and operations workflows. Distinct from Full-Stack Development & DevOps in scope: this page focuses on the Ops side and the pipeline tooling, while application-layer work is covered separately.
+At work I release internal tools on virtual machines and VPS servers: Nginx or Caddy in front, systemd or PM2 as process managers, read-only probes that check the server before and after each release, and linters and type checkers gated in the pipeline. On Scenia the release procedure is mine, while the application code is mostly my colleague's.
 
-## Technologies & tools
+I work as a developer who also runs the software I ship, not as a dedicated release engineer. Several pipelines cover projects that are paused or not yet in production, and I mark them as such.
 
-- **Docker**: containerization for self-development and hosting of open-source solutions (see Full-Stack Development for application use)
-- CI/CD pipelines (vendor evaluation under Entrepreneurship & Technical Leading)
-- See also Workflow Automation & API Integration for n8n-based pipelines
+## Tools and technologies
 
-## Responsibilities & operational scope
+GitHub Actions, Docker, Docker Compose, Terraform, Playwright, Vitest, pytest, Nginx, Caddy, systemd, PM2, Ruff, Mypy, Firebase Hosting, Proxmox VE, Lighthouse CI, Prometheus, Grafana.
 
-*Capability stub: significant operational content overlaps with Full- Stack Development & DevOps and System Administration. Dedicated entries will be populated automatically from anonymized project documentation.*
+## Where it shows
 
-## Projects & evidence
+### At work
 
-*Project entries are populated automatically from anonymized project documentation. None yet.*
+*Company projects are described without names of the company, its customers or suppliers.*
+
+- [Company website migration, containerization and evolution](https://alesop95.github.io/projects/en/company/company-website-migration-containerization/) (07/2026 - ongoing): I migrated the company website to a containerized setup on an internal virtual machine and designed the environments: staging on the LAN, production on a cloud server running the image built by the pipeline. The new site is not published yet.
+- [Translation quality verification with local and API-based LLMs](https://alesop95.github.io/projects/en/company/translation-qa-verifier/) (10/2026 - ongoing): I added a CI gate with Ruff and Mypy at zero findings, a per-language test bench with injected defects, and a deterministic checks layer. Only the original code of the first phases is by another author. Final installation on the server is still pending.
+- [Cryptographic integrity attestation of received documents and translations](https://alesop95.github.io/projects/en/company/document-integrity-attestation/) (10/2026 - ongoing): I defined the code signing and distribution policy, set up the company signing authority and certificate, and shipped the first signed release of the prototype in dated versions. The tool is still a proposal, not an adopted measure.
+- [Central collector for system administrator access logs](https://alesop95.github.io/projects/en/company/admin-access-log-collector/) (09/2026 - ongoing): I wrote the Python modules and a pytest suite that includes deliberately injected mutations to check that the tests catch them, plus one runbook per log source. A real-world acceptance test is kept distinct from local tests.
+- [ERP integration application and invoicing data parsing](https://alesop95.github.io/projects/en/company/invoicing-data-integration-app/) (11/2024 - ongoing): I took over an application that ran on one workstation, documented it step by step, and put it into service on an internal virtual machine behind a reverse proxy, with separate test and production setups.
+- [Scenia®: multilingual SaaS portal for a translation service](https://alesop95.github.io/projects/en/company/translation-service-portal/) (10/2024 - ongoing): I wrote the repeatable release procedure, with read-only probes before and after, qualified the new Node.js runtime and added monitoring of rate limits in Nginx. Most of the application code is my colleague's.
+
+### Personal projects
+
+- [trader-bot](https://alesop95.github.io/projects/en/personal/trader-bot/) (06/2026, paused): A Docker stack with IB Gateway, PostgreSQL, Prometheus and Grafana, health checks and an SSH deploy workflow, with unit tests. Stopped: the bot never went into operation, so the deployment path was never exercised in production.
+- [blog](https://alesop95.github.io/projects/en/personal/blog/) (05/2026 - ongoing): A GitHub Actions pipeline that builds and publishes the static site on GitHub Pages, with a quality gate of TypeScript, Biome, Vitest, Playwright with axe-core accessibility checks, and Lighthouse CI. The accessibility run still has known contrast failures.
+- [civitanext](https://alesop95.github.io/projects/en/personal/civitanext/) (07/2026 - ongoing): A test suite with Vitest and Playwright against a real Postgres, and a CI that also starts the app on the Cloudflare Workers runtime. Deployment is prepared but not done, since the hosting choice is on hold.
+- [my-wedding-day](https://alesop95.github.io/projects/en/personal/my-wedding-day/) (04/2026 - ongoing): A four-job CI pipeline (app, functions, Firestore rules, Playwright end-to-end on emulators), two environments described in Terraform with the plan read before applying, and release and data-migration scripts. All written by me.

@@ -1,0 +1,21 @@
+{
+ "id": "ops-m365",
+ "intro": {
+  "en": "I administer Microsoft 365 for a language services company as its IT Manager, mostly through scripts rather than the admin portal. I use PowerShell with Exchange Online and the Microsoft Graph API, with registered applications that have read-only permissions granted by the administrator, and certificate authentication when a task must run unattended.\n\nThe work I can show covers three areas: monitoring mailbox occupancy and quotas with scheduled alerts, exporting full mailboxes to a verified static archive, and extracting chat conversations with a documented chain of custody. In each case I check completeness by counting items against the server and I keep deletion as a separate, manual step.\n\nI also record the limits I met, such as a licensing requirement that led me to export from a desktop client instead of the server-side tool.",
+  "it": "Amministro Microsoft 365 per un'azienda di servizi linguistici come IT Manager, soprattutto con script e meno dal portale di amministrazione. Uso PowerShell con Exchange Online e l'API Microsoft Graph, con applicazioni registrate che hanno soli permessi di lettura concessi dall'amministratore, e l'autenticazione a certificato quando un compito deve girare senza presidio.\n\nIl lavoro che posso mostrare copre tre aree: il monitoraggio di occupazione e quote delle caselle con avvisi pianificati, l'esportazione di intere caselle in un archivio statico verificato, e l'estrazione di conversazioni di chat con catena di custodia documentata. In ogni caso verifico la completezza contando gli elementi rispetto al server e tengo la cancellazione come fase separata e manuale.\n\nAnnoto anche i limiti incontrati, come un requisito di licenza che mi ha portato a esportare da un client desktop invece che con lo strumento lato server.",
+  "es": "Administro Microsoft 365 para una empresa de servicios lingüísticos como IT Manager, sobre todo con scripts y menos desde el portal de administración. Uso PowerShell con Exchange Online y la API Microsoft Graph, con aplicaciones registradas que tienen solo permisos de lectura concedidos por el administrador, y autenticación por certificado cuando una tarea debe ejecutarse sin supervisión.\n\nEl trabajo que puedo mostrar abarca tres áreas: la monitorización de ocupación y cuotas de los buzones con avisos programados, la exportación de buzones completos a un archivo estático verificado, y la extracción de conversaciones de chat con cadena de custodia documentada. En cada caso compruebo la integridad contando elementos frente al servidor y dejo el borrado como fase separada y manual.\n\nTambién anoto los límites que encontré, como un requisito de licencia que me llevó a exportar desde un cliente de escritorio en lugar de la herramienta del lado del servidor."
+ },
+ "strumenti": [
+  "Microsoft 365",
+  "Exchange Online",
+  "Microsoft Graph",
+  "PowerShell",
+  "Outlook COM automation",
+  "PST files",
+  "SQLite",
+  "Python",
+  "openpyxl",
+  "Windows Task Scheduler",
+  "SHA-256"
+ ]
+}

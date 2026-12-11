@@ -1,0 +1,26 @@
+{
+ "id": "sec-gov",
+ "intro": {
+  "en": "I work on IT security governance as IT Manager of a language services company, where I am the technical owner of the network and the systems. In practice that means documenting the infrastructure as a source of truth that can be checked against the real thing, segmenting the network, keeping administrator access logs under a custody model that separates who administers from who holds the evidence, and turning a customer's contractual security requirements into technical measures with evidence.\n\nI use ISO/IEC 27001 as the reference for the documentation and for an internal portal that holds the asset inventory and maps it to the Annex A controls; the portal runs as an internal pilot. I am not an auditor or a certification consultant: I work on the technical side. At home I keep a segmented network project that so far is documented design, not running infrastructure.",
+  "it": "Mi occupo di governance della sicurezza informatica come IT Manager di un'azienda di servizi linguistici, dove sono il responsabile tecnico della rete e dei sistemi. In pratica documento l'infrastruttura come fonte di verità verificabile contro lo stato reale, segmento la rete, tengo i log degli accessi degli amministratori con un modello di custodia che separa chi amministra da chi conserva la prova, e traduco i requisiti contrattuali di sicurezza di un cliente in misure tecniche con le relative evidenze.\n\nUso ISO/IEC 27001 come riferimento per la documentazione e per un portale interno che tiene l'inventario degli asset e lo collega ai controlli dell'Annex A; il portale gira come pilota interno. Non sono un auditor né un consulente di certificazione: lavoro sul lato tecnico. A casa ho un progetto di rete segmentata che per ora è progettazione documentata, non infrastruttura in esercizio.",
+  "es": "Me ocupo del gobierno de la seguridad informática como IT Manager de una empresa de servicios lingüísticos, donde soy el responsable técnico de la red y de los sistemas. En la práctica documento la infraestructura como fuente de verdad verificable contra el estado real, segmento la red, mantengo los registros de acceso de los administradores con un modelo de custodia que separa a quien administra de quien conserva la prueba, y traduzco los requisitos contractuales de seguridad de un cliente en medidas técnicas con sus evidencias.\n\nUso ISO/IEC 27001 como referencia para la documentación y para un portal interno que mantiene el inventario de activos y lo vincula a los controles del Anexo A; el portal funciona como piloto interno. No soy auditor ni consultor de certificación: trabajo en el lado técnico. En casa tengo un proyecto de red segmentada que por ahora es diseño documentado, no infraestructura en producción."
+ },
+ "strumenti": [
+  "ISO/IEC 27001",
+  "Proxmox VE",
+  "VLAN 802.1Q",
+  "PowerShell",
+  "Python",
+  "RFC 3161",
+  "SHA-256",
+  "Keycloak",
+  "PostgreSQL",
+  "Node.js",
+  "Fastify",
+  "React",
+  "OPNsense",
+  "Microsoft 365",
+  "Markdown",
+  "Git"
+ ]
+}

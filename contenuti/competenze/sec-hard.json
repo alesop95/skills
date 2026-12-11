@@ -1,0 +1,27 @@
+{
+ "id": "sec-hard",
+ "intro": {
+  "en": "I harden systems and applications mostly as the person who takes a service into production and keeps it there. At work that means network segmentation and a hardening campaign on the security perimeter, numbered hardening steps on the virtual machines I run, access control and request authentication on a customer portal and its Python backend, and rate limits at the web server.\n\nOn my own projects I write the security rules myself: Firestore rules tested on an emulator, rate limiting, upload validation on real bytes, infrastructure described as code, and a self-hosted password manager with encrypted backups and a tested recovery. Much of the application code at work belongs to colleagues; my part is review, access control and the production side. The home network design is still on paper.",
+  "it": "Faccio hardening di sistemi e applicazioni soprattutto come la persona che porta un servizio in produzione e lo mantiene. In azienda significa segmentazione della rete e una campagna di hardening sul perimetro di sicurezza, interventi numerati di irrobustimento sulle macchine virtuali che gestisco, controllo degli accessi e autenticazione delle richieste su un portale clienti e sul suo backend Python, e limiti di frequenza sul server web.\n\nNei progetti personali scrivo io le regole di sicurezza: regole Firestore provate su emulatore, rate limiting, validazione degli upload sui byte reali, infrastruttura descritta come codice, e un password manager self-hosted con backup cifrati e ripristino verificato. Gran parte del codice applicativo in azienda è di colleghi; il mio lavoro è revisione, controllo degli accessi e lato produzione. Il progetto di rete domestica è ancora su carta.",
+  "es": "Hago bastionado de sistemas y aplicaciones sobre todo como la persona que lleva un servicio a producción y lo mantiene. En la empresa eso significa segmentación de la red y una campaña de bastionado del perímetro de seguridad, intervenciones numeradas de refuerzo en las máquinas virtuales que gestiono, control de acceso y autenticación de las peticiones en un portal de clientes y en su backend Python, y límites de frecuencia en el servidor web.\n\nEn mis proyectos personales escribo yo las reglas de seguridad: reglas de Firestore probadas en emulador, limitación de frecuencia, validación de subidas sobre los bytes reales, infraestructura descrita como código y un gestor de contraseñas autoalojado con copias cifradas y recuperación comprobada. Gran parte del código de aplicación en la empresa es de compañeros; lo mío es revisión, control de acceso y el lado de producción. El diseño de la red doméstica sigue sobre el papel."
+ },
+ "strumenti": [
+  "Nginx",
+  "Proxmox VE",
+  "Ubuntu",
+  "SSH",
+  "Next.js",
+  "FastAPI",
+  "Firestore",
+  "App Check",
+  "Terraform",
+  "Caddy",
+  "Vaultwarden",
+  "Docker Compose",
+  "age",
+  "VLAN 802.1Q",
+  "OPNsense",
+  "Auth.js",
+  "Zod"
+ ]
+}

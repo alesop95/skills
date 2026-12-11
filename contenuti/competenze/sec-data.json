@@ -1,0 +1,28 @@
+{
+ "id": "sec-data",
+ "intro": {
+  "en": "I handle data protection, digital evidence and cryptography as a practical matter of keeping data where it belongs and making copies verifiable. At work that covers a pipeline that answers customer security questionnaires without client content entering the repository, mailbox and chat archiving checked with SHA-256 and item counts, a tool that acquires a conversation under a signed mandate and produces a verifiable package, and a prototype that anchors document fingerprints to an external timestamp.\n\nIn personal projects I apply the same habits: anonymisation gates before publishing, hashed catalogues of evidence files, and server-side rules on a web app holding real guests' data. I use cryptographic primitives (hashes, timestamps, signatures, public-key backups) as a user and integrator; I have designed, but not yet implemented, a client-side encryption module.",
+  "it": "Mi occupo di protezione dei dati, prove digitali e crittografia in modo pratico: tenere i dati dove devono stare e rendere verificabili le copie. In azienda significa una pipeline che risponde ai questionari di sicurezza dei clienti senza che contenuti dei clienti entrino nel repository, l'archiviazione di caselle e chat verificata con SHA-256 e conteggio degli elementi, uno strumento che acquisisce una conversazione su incarico firmato e produce un pacchetto verificabile, e un prototipo che ancora le impronte dei documenti a una marca temporale esterna.\n\nNei progetti personali applico le stesse abitudini: filtri di anonimizzazione prima di pubblicare, cataloghi di file di prova con hash, regole lato server su un'app web che contiene dati reali di invitati. Uso le primitive crittografiche (hash, marche temporali, firme, backup a chiave pubblica) da utilizzatore e integratore; ho progettato, ma non ancora realizzato, un modulo di cifratura lato client.",
+  "es": "Me ocupo de la protección de datos, las pruebas digitales y la criptografía de forma práctica: mantener los datos donde deben estar y hacer verificables las copias. En la empresa eso significa una pipeline que responde a los cuestionarios de seguridad de los clientes sin que contenido de los clientes entre en el repositorio, el archivado de buzones y chats verificado con SHA-256 y recuento de elementos, una herramienta que adquiere una conversación por encargo firmado y produce un paquete verificable, y un prototipo que ancla las huellas de los documentos a un sello de tiempo externo.\n\nEn proyectos personales aplico los mismos hábitos: filtros de anonimización antes de publicar, catálogos de pruebas con hash y reglas del lado servidor en una aplicación con datos reales de invitados. Uso las primitivas criptográficas (hashes, sellos de tiempo, firmas, copias de seguridad con clave pública) como usuario e integrador; he diseñado, pero aún no implementado, un módulo de cifrado del lado cliente."
+ },
+ "strumenti": [
+  "SHA-256",
+  "RFC 3161",
+  "PowerShell",
+  "Python",
+  "Microsoft Graph",
+  "Exchange Online PowerShell",
+  "Authenticode",
+  "X.509",
+  "C#",
+  "DuckDB",
+  "Parquet",
+  "GPG",
+  "age",
+  "Firebase Authentication",
+  "Firestore",
+  "scrypt",
+  "Microsoft Entra ID",
+  "pytest"
+ ]
+}

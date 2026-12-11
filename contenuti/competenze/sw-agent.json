@@ -1,0 +1,21 @@
+{
+ "id": "sw-agent",
+ "intro": {
+  "en": "I design the working environment for coding agents (Claude Code and Codex): how a project keeps its memory on disk instead of in the chat, which rules an agent always follows, what it may and may not do, and how the same system behaves on both clients. I do this as one author, on about thirty of my own repositories, for over six months.\n\nThe evidence is mainly my project template: versioned memory, always-on rules with a measured size budget, system skills, mechanical checks for rules that would otherwise be violated silently, and commits that stay manual. I have also built a tutoring system on Claude Code subagents, now paused. This is personal practice, not agents deployed for customers.",
+  "it": "Progetto l'ambiente di lavoro degli agenti di codifica (Claude Code e Codex): come un progetto tiene la propria memoria su disco e non nella chat, quali regole un agente segue sempre, che cosa può e non può fare, e come lo stesso sistema si comporta sui due client. Lo faccio da autore unico, su una trentina di miei repository, da più di sei mesi.\n\nLa prova principale è il mio template di progetto: memoria versionata, regole sempre attive con un budget di dimensione misurato, skill di sistema, controlli meccanici per le regole che altrimenti verrebbero violate in silenzio, e commit che restano manuali. Ho anche costruito un sistema di tutoraggio su subagent di Claude Code, oggi fermo. È pratica personale, non agenti messi in esercizio per clienti.",
+  "es": "Diseño el entorno de trabajo de los agentes de programación (Claude Code y Codex): cómo un proyecto guarda su memoria en disco y no en el chat, qué reglas sigue siempre un agente, qué puede y qué no puede hacer, y cómo se comporta el mismo sistema en los dos clientes. Lo hago como autor único, en unos treinta repositorios míos, desde hace más de seis meses.\n\nLa prueba principal es mi plantilla de proyecto: memoria versionada, reglas siempre activas con un presupuesto de tamaño medido, skills de sistema, controles mecánicos para las reglas que de otro modo se violarían en silencio, y commits que siguen siendo manuales. También construí un sistema de tutoría sobre subagentes de Claude Code, hoy parado. Es práctica personal, no agentes en producción para clientes."
+ },
+ "strumenti": [
+  "Claude Code",
+  "Codex",
+  "Model Context Protocol (MCP)",
+  "Python",
+  "PowerShell",
+  "Markdown",
+  "Git",
+  "git-filter-repo",
+  "SSH",
+  "GitHub CLI",
+  "Anki"
+ ]
+}

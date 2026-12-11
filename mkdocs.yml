@@ -2,7 +2,7 @@ site_name: Skills
 # Serve al sitemap e ai link canonici. Mancava, e senza di esso alcune funzioni
 # del tema degradano in silenzio; va tenuto allineato all'URL delle Pages.
 site_url: https://alesop95.github.io/skills/
-site_description: Technical and soft skills knowledge base
+site_description: Competences, each with the projects that demonstrate it
 theme:
   name: material
   # Allineata al locale di default del plugin i18n qui sotto.
@@ -28,48 +28,40 @@ theme:
 extra_css:
   - stylesheets/extra.css
 
+# >>> nav generato da scripts/genera_competenze.py, non modificare a mano
 nav:
   - Home: index.md
-  - Technical:
-    - Infrastructure:
-      - Infrastructure & Virtualization: technical/infrastructure/infrastructure-virtualization.md
-      - Networking Engineering & Security: technical/infrastructure/networking-engineering-security.md
-      - Backup & Disaster Recovery: technical/infrastructure/backup-disaster-recovery.md
-    - Security:
-      - Cybersecurity & IT Governance: technical/security/cybersecurity-it-governance.md
-      - Data Protection & Cryptography: technical/security/data-protection-cryptography.md
-    - Cloud:
-      - Cloud Platforms & Services: technical/cloud/cloud-platforms-services.md
-    - Software Engineering:
-      - Full-Stack Development & DevOps: technical/software-engineering/fullstack-development-devops.md
-      - LLMs & Generative AI: technical/software-engineering/llms-generative-ai.md
-      - ERP & Business Applications: technical/software-engineering/erp-business-applications.md
-      - Workflow Automation & API Integration: technical/software-engineering/workflow-automation-api-integration.md
-      - Ad-hoc Internal Development: technical/software-engineering/adhoc-internal-development.md
-      - DevOps: technical/software-engineering/devops.md
-    - Data:
-      - Data Management, Analytics & Reporting: technical/data/data-management-analytics-reporting.md
-    - IT Operations:
-      - System Administration: technical/it-operations/system-administration.md
-      - Advanced Helpdesk: technical/it-operations/advanced-helpdesk.md
-      - Software & License Management: technical/it-operations/software-license-management.md
-      - Time & Attendance Management: technical/it-operations/time-attendance-management.md
-      - IT Administration & Billing: technical/it-operations/it-administration-billing.md
-      - Formatting Machines & Operating Systems: technical/it-operations/formatting-machines-os.md
-      - Microsoft 365 Business: technical/it-operations/microsoft-365-business.md
-      - Windows Shell & Registry Customization: technical/it-operations/windows-shell-registry-customization.md
-    - Management:
-      - Leadership & Cross-Cutting Responsibilities: technical/management/leadership-management.md
-      - Project Planning & Scheduling: technical/management/project-planning-scheduling.md
-      - Technical Knowledge Architecture & Documentation: technical/management/technical-knowledge-architecture.md
-      - Quality Certification: technical/management/quality-certification.md
-      - Entrepreneurship & Technical Leading: technical/management/entrepreneurship-technical-leading.md
-      - IT Service Design & User Experience: technical/management/it-service-design-ux.md
-      - Product Management: technical/management/product-management.md
-      - Technical Hiring & Evaluation: technical/management/technical-hiring-evaluation.md
-      - UX & UI Design: technical/management/ux-ui-design.md
-  - Soft Skills:
-    - Soft Skills: soft/index.md
+  - Infrastructure & Cloud:
+    - Network Design & Security: technical/infrastructure/networking-engineering-security.md
+    - Infrastructure & Virtualization: technical/infrastructure/infrastructure-virtualization.md
+    - Backup, Storage & Disaster Recovery: technical/infrastructure/backup-disaster-recovery.md
+    - Cloud Platforms & Services: technical/cloud/cloud-platforms-services.md
+  - Security:
+    - Cybersecurity & IT Governance: technical/security/cybersecurity-it-governance.md
+    - Data Protection, Evidence & Cryptography: technical/security/data-protection-cryptography.md
+    - System & Application Hardening: technical/security/system-application-hardening.md
+  - IT Operations:
+    - System Administration & Troubleshooting: technical/it-operations/system-administration.md
+    - Microsoft 365 Administration: technical/it-operations/microsoft-365-business.md
+    - Monitoring, Logging & Endpoint Management: technical/it-operations/monitoring-endpoint-management.md
+  - Software Engineering:
+    - Full-Stack Development: technical/software-engineering/fullstack-development-devops.md
+    - Testing, CI/CD & Release Engineering: technical/software-engineering/devops.md
+    - LLMs & Generative AI: technical/software-engineering/llms-generative-ai.md
+    - AI Agent Engineering & Governance: technical/software-engineering/ai-agent-engineering.md
+    - ERP & Business Applications: technical/software-engineering/erp-business-applications.md
+    - Workflow Automation & API Integration: technical/software-engineering/workflow-automation-api-integration.md
+  - Data:
+    - Data Engineering, Analytics & Reporting: technical/data/data-management-analytics-reporting.md
+  - Audio, Embedded & Hardware:
+    - Audio, Acoustics & DSP: technical/audio-embedded/audio-acoustics-dsp.md
+    - Embedded Systems, Hardware & Reverse Engineering: technical/audio-embedded/embedded-hardware-reverse-engineering.md
+  - Management & Documentation:
+    - Technical Documentation & Knowledge Architecture: technical/management/technical-knowledge-architecture.md
+    - IT Leadership & Vendor Management: technical/management/leadership-management.md
+    - Project Planning & Delivery: technical/management/project-planning-scheduling.md
+  - Soft Skills: soft/index.md
+# <<< fine nav generato
 
 # Icone footer (Material le mostra accanto alla nota "Made with Material for MkDocs", che
 # resta perche' non impostiamo extra.generator: false).
@@ -97,13 +89,10 @@ extra:
 # riservatezza leggerebbe "nome punto it" come un nome di dominio, ed e' giusto
 # che lo faccia.
 #
-# La lingua di default e' l'inglese e non l'italiano come sui
-# progetti, per una ragione tecnica: i file senza suffisso sono quelli in cui la
-# pipeline di lettore-doc inietta le evidenze, l'identificativo stabile di ogni
-# evidenza contiene lo slug del file, e le quattro intestazioni di contratto su
-# cui gli script si appoggiano sono in inglese. Tenere l'inglese come default
-# lascia intatti gli URL esistenti e i duecentoquarantasei identificativi gia'
-# pubblicati.
+# La lingua di default e' l'inglese, per non cambiare gli indirizzi gia' pubblicati e
+# citati nel CV. Pagine, nav e traduzioni del nav si generano con
+# scripts/genera_competenze.py dalla mappa progetti-competenze del repository
+# projects (ADR-023 di my-cv).
 #
 # fallback_to_default: una pagina non ancora tradotta resta visibile nella lingua
 # di default invece di dare 404, quindi il meccanismo funziona da subito e la
@@ -113,6 +102,7 @@ plugins:
   - i18n:
       docs_structure: suffix
       fallback_to_default: true
+# >>> traduzioni nav generate
       languages:
         - locale: en
           default: true
@@ -121,9 +111,72 @@ plugins:
         - locale: it
           name: Italiano
           build: true
+          nav_translations:
+            "Home": "Home"
+            "Infrastructure & Cloud": "Infrastruttura e cloud"
+            "Security": "Sicurezza"
+            "IT Operations": "Operazioni IT"
+            "Software Engineering": "Ingegneria del software"
+            "Data": "Dati"
+            "Audio, Embedded & Hardware": "Audio, embedded e hardware"
+            "Management & Documentation": "Gestione e documentazione"
+            "Network Design & Security": "Progettazione e sicurezza delle reti"
+            "Infrastructure & Virtualization": "Infrastruttura e virtualizzazione"
+            "Backup, Storage & Disaster Recovery": "Backup, storage e disaster recovery"
+            "Cloud Platforms & Services": "Piattaforme e servizi cloud"
+            "Cybersecurity & IT Governance": "Cybersecurity e governance IT"
+            "Data Protection, Evidence & Cryptography": "Protezione dei dati, prove digitali e crittografia"
+            "System & Application Hardening": "Hardening di sistemi e applicazioni"
+            "System Administration & Troubleshooting": "Amministrazione di sistema e diagnosi dei guasti"
+            "Microsoft 365 Administration": "Amministrazione di Microsoft 365"
+            "Monitoring, Logging & Endpoint Management": "Monitoraggio, raccolta log e gestione degli endpoint"
+            "Full-Stack Development": "Sviluppo full-stack"
+            "Testing, CI/CD & Release Engineering": "Test, CI/CD e rilascio"
+            "LLMs & Generative AI": "LLM e intelligenza artificiale generativa"
+            "AI Agent Engineering & Governance": "Ingegneria e governo degli agenti di IA"
+            "ERP & Business Applications": "ERP e applicazioni gestionali"
+            "Workflow Automation & API Integration": "Automazione dei flussi e integrazione di API"
+            "Data Engineering, Analytics & Reporting": "Ingegneria dei dati, analisi e reportistica"
+            "Audio, Acoustics & DSP": "Audio, acustica e DSP"
+            "Embedded Systems, Hardware & Reverse Engineering": "Sistemi embedded, hardware e reverse engineering"
+            "Technical Documentation & Knowledge Architecture": "Documentazione tecnica e architettura della conoscenza"
+            "IT Leadership & Vendor Management": "Leadership IT e gestione dei fornitori"
+            "Project Planning & Delivery": "Pianificazione e conduzione dei progetti"
         - locale: es
           name: Español
           build: true
+          nav_translations:
+            "Home": "Inicio"
+            "Infrastructure & Cloud": "Infraestructura y nube"
+            "Security": "Seguridad"
+            "IT Operations": "Operaciones de TI"
+            "Software Engineering": "Ingeniería de software"
+            "Data": "Datos"
+            "Audio, Embedded & Hardware": "Audio, sistemas embebidos y hardware"
+            "Management & Documentation": "Gestión y documentación"
+            "Network Design & Security": "Diseño y seguridad de redes"
+            "Infrastructure & Virtualization": "Infraestructura y virtualización"
+            "Backup, Storage & Disaster Recovery": "Copias de seguridad, almacenamiento y recuperación ante desastres"
+            "Cloud Platforms & Services": "Plataformas y servicios en la nube"
+            "Cybersecurity & IT Governance": "Ciberseguridad y gobierno de TI"
+            "Data Protection, Evidence & Cryptography": "Protección de datos, pruebas digitales y criptografía"
+            "System & Application Hardening": "Bastionado de sistemas y aplicaciones"
+            "System Administration & Troubleshooting": "Administración de sistemas y diagnóstico de averías"
+            "Microsoft 365 Administration": "Administración de Microsoft 365"
+            "Monitoring, Logging & Endpoint Management": "Monitorización, registros y gestión de endpoints"
+            "Full-Stack Development": "Desarrollo full-stack"
+            "Testing, CI/CD & Release Engineering": "Pruebas, CI/CD y despliegue"
+            "LLMs & Generative AI": "LLM e inteligencia artificial generativa"
+            "AI Agent Engineering & Governance": "Ingeniería y gobierno de agentes de IA"
+            "ERP & Business Applications": "ERP y aplicaciones de gestión"
+            "Workflow Automation & API Integration": "Automatización de flujos e integración de API"
+            "Data Engineering, Analytics & Reporting": "Ingeniería de datos, análisis e informes"
+            "Audio, Acoustics & DSP": "Audio, acústica y DSP"
+            "Embedded Systems, Hardware & Reverse Engineering": "Sistemas embebidos, hardware e ingeniería inversa"
+            "Technical Documentation & Knowledge Architecture": "Documentación técnica y arquitectura del conocimiento"
+            "IT Leadership & Vendor Management": "Liderazgo de TI y gestión de proveedores"
+            "Project Planning & Delivery": "Planificación y ejecución de proyectos"
+# <<< fine traduzioni nav
 
 markdown_extensions:
   - pymdownx.highlight

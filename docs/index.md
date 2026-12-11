@@ -1,32 +1,46 @@
-# Skills Documentation
+# Competences
 
-This knowledge base documents technical skills, soft skills, capabilities, and operational responsibilities. Each technical Capability page follows a fixed structure: **Overview**, **Technologies & tools**, **Responsibilities & operational scope**, **Projects & evidence**.
+This site lists what I can do, competence by competence, and for each one the projects where it can be checked: company work, personal projects and studies. Every project link leads to its page on the [projects site](https://alesop95.github.io/projects/), where context, role, technologies and results are described. The pages are generated from the same map that links each project to the competences it demonstrates, so they change when the projects change.
 
-| Domain | Capabilities |
-|--------|-------------|
-| [Infrastructure](technical/infrastructure/infrastructure-virtualization.md) | Virtualization, Networking, Backup & DR |
-| [Security](technical/security/cybersecurity-it-governance.md) | Cybersecurity, Data Protection |
-| [Cloud](technical/cloud/cloud-platforms-services.md) | Cloud Platforms & Services |
-| [Software Engineering](technical/software-engineering/fullstack-development-devops.md) | Full-Stack, LLMs, ERP, Automation, DevOps |
-| [Data](technical/data/data-management-analytics-reporting.md) | Data Management, Analytics & Reporting |
-| [IT Operations](technical/it-operations/system-administration.md) | SysAdmin, Helpdesk, License Mgmt, Billing |
-| [Management](technical/management/leadership-management.md) | Leadership, Project Planning, Documentation, Quality |
----
+## Infrastructure & Cloud
 
-**[Soft Skills](soft/index.md)** copre lavoro di squadra, comunicazione, leadership e altre competenze trasversali, separate dalle capability tecniche qui sopra.
+- [Network Design & Security](technical/infrastructure/networking-engineering-security.md): 2 projects
+- [Infrastructure & Virtualization](technical/infrastructure/infrastructure-virtualization.md): 8 projects
+- [Backup, Storage & Disaster Recovery](technical/infrastructure/backup-disaster-recovery.md): 5 projects
+- [Cloud Platforms & Services](technical/cloud/cloud-platforms-services.md): 5 projects
 
-**[Skills Knowledge Graph](graphify-out/graph.html)** visualizza in modo interattivo le relazioni tra Capability, generata automaticamente con graphify.
+## Security
 
-## Role overview
+- [Cybersecurity & IT Governance](technical/security/cybersecurity-it-governance.md): 5 projects
+- [Data Protection, Evidence & Cryptography](technical/security/data-protection-cryptography.md): 12 projects
+- [System & Application Hardening](technical/security/system-application-hardening.md): 9 projects
 
-Designs, implements, and manages the technical and organizational measures required to protect informational assets, including security procedures, incident management, and IT-related business continuity.
+## IT Operations
 
-Coordinates the IT team and plays a strategic role in the definition and implementation of the corporate technology roadmap. Holds full responsibility for the IT infrastructure and software development activities, with particular focus on SaaS solutions, ensuring adoption of modern cybersecurity best practices.
+- [System Administration & Troubleshooting](technical/it-operations/system-administration.md): 4 projects
+- [Microsoft 365 Administration](technical/it-operations/microsoft-365-business.md): 3 projects
+- [Monitoring, Logging & Endpoint Management](technical/it-operations/monitoring-endpoint-management.md): 4 projects
 
-Acts as system administrator and security lead for the entire IT infrastructure, including the design and operation of structured networks (LAN, WAN, VPN, VLAN, firewalls), configuration and maintenance of physical and virtual servers, and implementation of backup and disaster-recovery policies.
+## Software Engineering
 
-Ensures compliance with ISO/IEC 27001 and GDPR, and oversees the adoption of protection tooling (EDR, anti-malware, endpoint security).
+- [Full-Stack Development](technical/software-engineering/fullstack-development-devops.md): 9 projects
+- [Testing, CI/CD & Release Engineering](technical/software-engineering/devops.md): 10 projects
+- [LLMs & Generative AI](technical/software-engineering/llms-generative-ai.md): 9 projects
+- [AI Agent Engineering & Governance](technical/software-engineering/ai-agent-engineering.md): 2 projects
+- [ERP & Business Applications](technical/software-engineering/erp-business-applications.md): 5 projects
+- [Workflow Automation & API Integration](technical/software-engineering/workflow-automation-api-integration.md): 6 projects
 
-Holds responsibility for IT governance, vendor management, and integration of ERP and business applications, contributing to the resilience and efficiency of corporate processes.
+## Data
 
-Supports executive direction in defining IT strategy and digital transformation, with cross-cutting competence in networking, software development, AI, virtualization, and cloud. Actively contributes to the creation and maintenance of structured technical documentation, recognized as a strategic industrial asset capturing the state of the art, the implemented configurations, and the adopted/planned technical decisions.
+- [Data Engineering, Analytics & Reporting](technical/data/data-management-analytics-reporting.md): 15 projects
+
+## Audio, Embedded & Hardware
+
+- [Audio, Acoustics & DSP](technical/audio-embedded/audio-acoustics-dsp.md): 8 projects
+- [Embedded Systems, Hardware & Reverse Engineering](technical/audio-embedded/embedded-hardware-reverse-engineering.md): 7 projects
+
+## Management & Documentation
+
+- [Technical Documentation & Knowledge Architecture](technical/management/technical-knowledge-architecture.md): 10 projects
+- [IT Leadership & Vendor Management](technical/management/leadership-management.md): 5 projects
+- [Project Planning & Delivery](technical/management/project-planning-scheduling.md): 4 projects

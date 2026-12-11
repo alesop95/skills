@@ -1,80 +1,28 @@
 # ERP & Business Applications
 
-## Overview
+As IT Manager I look after the business applications of the company, and I write code that connects to them. I work mostly with an open source ERP through its XML-RPC interface: reading order lines for monthly invoicing reports, extracting data for commercial analysis, and loading leads into the CRM.
 
-Maintenance, development, and major-version migration of ERP systems supporting corporate operations, including technical project management of cross-version module migrations. Covers collaboration with external software houses and direct intervention on business processes via the ERP platform.
+I also migrate business systems off unsupported platforms, such as a legacy management application moved from an out-of-support Ubuntu release to a supported one in containers, and a time and attendance system moved to a new Windows Server. On the customer portal I took design decisions on the ERP integration, which is currently suspended. I am not an ERP consultant: I do not configure accounting or modules, I integrate and keep applications running.
 
-## Technologies & tools
+## Tools and technologies
 
-- **Odoo**: primary ERP platform, with hands-on experience across versions 12 through 18
-- Module-level customization within the Odoo framework
-- See also IT Administration & Billing for ERP-integrated invoicing
+Odoo, XML-RPC, Python, Flask, Next.js, DuckDB, SQL, Docker, Proxmox VE, Ubuntu, Windows Server, IIS, MariaDB, Microsoft Graph.
 
-## Responsibilities & operational scope
+## Where it shows
 
-- Maintenance of ERP systems to ensure operational efficiency
-- Analysis of business processes and collaboration with external software houses
-- ERP development (see also Ad-hoc Internal Development and Full-Stack Development for the underlying programming skills)
-- Technical project management of ERP module migration between major versions (Odoo v12 → v18)
+### At work
 
-## Projects & evidence
+*Company projects are described without names of the company, its customers or suppliers.*
 
-### Odoo Platform (T-Rex host)
-<!-- graphify-evidence-id: b2bc3aeae5f0 -->
+- [ERP integration application and invoicing data parsing](https://alesop95.github.io/projects/en/company/invoicing-data-integration-app/) (11/2024 - ongoing): I took over an application written by a former colleague, documented it and moved it to an internal virtual machine. It reads order lines from the ERP over XML-RPC to build the monthly invoicing report. Later I also rewrote the conversion logic.
+- [Impact analysis and integrations on the company ERP](https://alesop95.github.io/projects/en/company/erp-integration-impact-analysis/) (05/2025 - ongoing): Impact analysis of the company ERP code before changes: where a field, a rule or a view is used, with links to the exact lines, plus customizations and a prototype integration between a web portal and the ERP.
+- [Commercial data analysis from two management systems and email, with leads for the CRM](https://alesop95.github.io/projects/en/company/commercial-data-analysis-leads/) (11/2026 - ongoing): I wrote the read-only extractor for the ERP over XML-RPC and the final step that prepares leads for the CRM, assigned to sales people; so far they are loaded only into a test instance. I own the architecture and review the pull requests of a colleague who writes the SQL business views.
+- [Migration of a legacy management software to a supported operating system](https://alesop95.github.io/projects/en/company/legacy-management-software-migration/) (02/2026 - ongoing): I rebuilt a legacy management application, used as a historical archive, on a supported Ubuntu virtual machine with containers and separate production and test instances. Done with the working group.
+- [Scenia®: multilingual SaaS portal for a translation service](https://alesop95.github.io/projects/en/company/translation-service-portal/) (10/2024 - ongoing): On the customer portal, built mainly by a colleague, I extended the ERP integration and took the domain decisions behind it, each recorded as an ADR: credits charged to the user, company invoiced, draft sales orders. Never in production; suspended.
 
-- **Source**: `TREX.md`
-- **Graph community**: 1
+### Earlier work
 
-Odoo è dove gira il portale TREX C’è un ambiente di test: https://[RIMOSSO]/it_IT/web/login#home
+*From work documents that predate the project repositories; no public page to link.*
 
-*Technology stack: to be enriched from source document.*
-
-### PO Purchase Order
-<!-- graphify-evidence-id: fdd25132a6ae -->
-
-- **Source**: `Programmazione cambio anno in TREX.md`
-- **Graph community**: 10
-
-Per accedere ai PO cercare Purchase order: Per accedere alle fatture cercare ‘INV sequence’: All’interno di una di queste sezioni > Modifica > si aggiunge una riga con il periodo dell’anno (Da – a):
-
-*Technology stack: to be enriched from source document.*
-
-### AUT Autofattura
-<!-- graphify-evidence-id: 28e1f6ae37c4 -->
-
-- **Source**: `Programmazione cambio anno in TREX.md`
-- **Graph community**: 10
-
-Le auto-fatture (AUT) sono eventualmente documenti emessi per assolvere l’IVA in casi di reverse charge/integrazione (fornitori esteri, acquisti intracomunitari, ecc.) usano [HOSTNAME_2] e registri dedic
-
-*Technology stack: to be enriched from source document.*
-
-### Sequenze Odoo (Funzioni Tecniche)
-<!-- graphify-evidence-id: f268f21069c2 -->
-
-- **Source**: `Programmazione cambio anno in TREX.md`
-- **Graph community**: 10
-
-Per poter cambiare la numerazione delle sequenze degli SO, dei PO e delle fatture bisogna andare in Impostazioni > Funzioni tecniche > Sequenze: Per accedere agli SO bisogna cercare Sales Order: Per a
-
-*Technology stack: to be enriched from source document.*
-
-### Task (Odoo project)
-<!-- graphify-evidence-id: 4a79d66f5b88 -->
-
-- **Source**: `T-Rex tour _ Episodio 1 - Parte 1.md`
-- **Graph community**: 0
-
-[PERSONA_13] 1:30 E fondamentalmente, che cosa fanno i commerciali quando, quando hanno dei nuovi contatti, perché vanno in fiera, contattano qualcuno per telefono, contattano qualcuno
-
-*Technology stack: to be enriched from source document.*
-
-### Traduttore/freelancer
-<!-- graphify-evidence-id: b71ac3203dba -->
-
-- **Source**: `TREX.md`
-- **Graph community**: 10
-
-I nostri fornitori (tutti) e clienti (non tutti) accedono in front-end come noi siamo in front-end qua. Esempio: creiamo un PO per traduttore, inviamo nuova richiesta e il traduttore risponde alla mai
-
-*Technology stack: to be enriched from source document.*
+- (2025-2026) I developed on the ERP following a controlled flow with the external development partner: local branch, push to the test instance, review, then release to production.
+- (2022-2026) I administered the company ERP used for orders, purchases and invoicing: year-end sequence changes, mail server set-up, and diagnosis of session errors reported by users, documented as written tickets.

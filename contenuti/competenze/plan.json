@@ -1,0 +1,20 @@
+{
+ "id": "plan",
+ "intro": {
+  "en": "I plan and run IT projects as the IT Manager of a language services company. The documented work is a network overhaul carried out in stages over more than a year: documentation first, then VLAN segmentation by device class, an audit of the physical and electrical layer, a hardening campaign and a telephony migration, each recorded in a chronological log with its decisions.\n\nI also evaluate tools before adopting them. For task scheduling with dependencies I compared four Gantt options and installed an open source platform, which is not in use yet, and I say so. I built an inventory and review portal to support the operational side of an ISO/IEC 27001 certification path; it is a pilot and its effect on audit preparation is not measured.\n\nMy plans are working documents, not formal project management with dedicated tooling: the roadmap lives in the repositories and the records of decisions.",
+  "it": "Pianifico e conduco progetti IT come IT Manager di un'azienda di servizi linguistici. Il lavoro documentato è un intervento sulla rete portato avanti per fasi in più di un anno: prima la documentazione, poi la segmentazione in VLAN per classe di dispositivo, un audit del livello fisico ed elettrico, una campagna di hardening e la migrazione della telefonia, ciascuna registrata in una cronologia con le sue decisioni.\n\nValuto gli strumenti prima di adottarli. Per pianificare attività con dipendenze ho confrontato quattro soluzioni con diagrammi di Gantt e installato una piattaforma open source, che per ora non è in uso, e lo dico. Ho costruito un portale di inventario e revisioni per supportare la parte operativa di un percorso di certificazione ISO/IEC 27001; è un pilota e l'effetto sulla preparazione agli audit non è misurato.\n\nI miei piani sono documenti di lavoro e non project management formale con strumenti dedicati: la roadmap vive nei repository e nei registri delle decisioni.",
+  "es": "Planifico y dirijo proyectos de TI como IT Manager de una empresa de servicios lingüísticos. El trabajo documentado es una intervención en la red llevada a cabo por fases durante más de un año: primero la documentación, luego la segmentación en VLAN por clase de dispositivo, una auditoría de la capa física y eléctrica, una campaña de hardening y la migración de la telefonía, registradas en una cronología con sus decisiones.\n\nPara planificar tareas con dependencias comparé cuatro opciones con diagramas de Gantt e instalé una plataforma de código abierto, que por ahora no se usa, y lo digo. Construí un portal de inventario y revisiones para apoyar la parte operativa de un camino de certificación ISO/IEC 27001; es un piloto y su efecto en la preparación de auditorías no está medido.\n\nMis planes son documentos de trabajo y no gestión de proyectos formal con herramientas dedicadas: la hoja de ruta vive en los repositorios y en los registros de decisiones."
+ },
+ "strumenti": [
+  "OpenProject",
+  "Docker Compose",
+  "Gantt charts",
+  "Architecture Decision Records",
+  "ISO/IEC 27001:2022",
+  "Proxmox VE",
+  "Markdown",
+  "Git",
+  "Mermaid",
+  "Flutter"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "sw-erp",
+ "intro": {
+  "en": "As IT Manager I look after the business applications of the company, and I write code that connects to them. I work mostly with an open source ERP through its XML-RPC interface: reading order lines for monthly invoicing reports, extracting data for commercial analysis, and loading leads into the CRM.\n\nI also migrate business systems off unsupported platforms, such as a legacy management application moved from an out-of-support Ubuntu release to a supported one in containers, and a time and attendance system moved to a new Windows Server. On the customer portal I took design decisions on the ERP integration, which is currently suspended. I am not an ERP consultant: I do not configure accounting or modules, I integrate and keep applications running.",
+  "it": "Come IT Manager seguo le applicazioni gestionali dell'azienda e scrivo codice che si collega ad esse. Lavoro soprattutto con un ERP open source attraverso la sua interfaccia XML-RPC: lettura delle righe degli ordini per i report di fatturazione mensile, estrazione di dati per l'analisi commerciale, caricamento di lead nel CRM.\n\nMigro anche sistemi gestionali fuori da piattaforme non più supportate, come un gestionale storico spostato da una versione di Ubuntu fuori supporto a una supportata in container, e un sistema di rilevazione presenze portato su un nuovo Windows Server. Sul portale clienti ho preso decisioni di progetto sull'integrazione con l'ERP, oggi sospesa. Non sono un consulente ERP: non configuro contabilità o moduli, integro le applicazioni e le tengo in esercizio.",
+  "es": "Como IT Manager superviso las aplicaciones de gestión de la empresa y escribo código que se conecta a ellas. Trabajo sobre todo con un ERP de código abierto a través de su interfaz XML-RPC: lectura de las líneas de pedido para los informes de facturación mensual, extracción de datos para el análisis comercial y carga de leads en el CRM.\n\nTambién migro sistemas de gestión fuera de plataformas sin soporte, como una aplicación de gestión histórica trasladada de una versión de Ubuntu sin soporte a una soportada en contenedores, y un sistema de control de presencia llevado a un nuevo Windows Server. En el portal de clientes tomé decisiones de diseño sobre la integración con el ERP, hoy suspendida. No soy consultor de ERP: no configuro contabilidad ni módulos, integro las aplicaciones y las mantengo en producción."
+ },
+ "strumenti": [
+  "Odoo",
+  "XML-RPC",
+  "Python",
+  "Flask",
+  "Next.js",
+  "DuckDB",
+  "SQL",
+  "Docker",
+  "Proxmox VE",
+  "Ubuntu",
+  "Windows Server",
+  "IIS",
+  "MariaDB",
+  "Microsoft Graph"
+ ]
+}

@@ -1,148 +1,38 @@
-# Data Protection & Cryptography
+# Data Protection, Evidence & Cryptography
 
-## Overview
+I handle data protection, digital evidence and cryptography as a practical matter of keeping data where it belongs and making copies verifiable. At work that covers a pipeline that answers customer security questionnaires without client content entering the repository, mailbox and chat archiving checked with SHA-256 and item counts, a tool that acquires a conversation under a signed mandate and produces a verifiable package, and a prototype that anchors document fingerprints to an external timestamp.
 
-Protection of corporate and personal data through encryption at rest, secure password management at enterprise scale, and selection of zero-knowledge storage solutions. Covers full-disk encryption, container- based encryption, and centralized credential vaults deployed across LAN.
+In personal projects I apply the same habits: anonymisation gates before publishing, hashed catalogues of evidence files, and server-side rules on a web app holding real guests' data. I use cryptographic primitives (hashes, timestamps, signatures, public-key backups) as a user and integrator; I have designed, but not yet implemented, a client-side encryption module.
 
-## Technologies & tools
+## Tools and technologies
 
-- **Vaultwarden**: self-hosted Bitwarden-compatible password manager, deployed across corporate LAN
-- **KeePass XC**: local password manager for individual use
-- **BitLocker**: Windows full-disk encryption
-- **VeraCrypt**: container-based encryption
-- **Proton Drive**: zero-knowledge cloud storage
-- **OneDrive Personal Vault**: encrypted partition within OneDrive
+SHA-256, RFC 3161, PowerShell, Python, Microsoft Graph, Exchange Online PowerShell, Authenticode, X.509, C#, DuckDB, Parquet, GPG, age, Firebase Authentication, Firestore, scrypt, Microsoft Entra ID, pytest.
 
-## Responsibilities & operational scope
+## Where it shows
 
-- Data protection and cryptography across endpoints and storage
-- Password manager development and deployment:
-  - KeePass XC for private use
-  - Vaultwarden deployed across the corporate LAN as enterprise credential vault
-- BitLocker administration for full-disk encryption on Windows endpoints
-- VeraCrypt for encrypted containers and portable encrypted volumes
-- Evaluation and use of zero-knowledge cloud storage (Proton Drive)
-- Use of OneDrive Personal Vault for selective encryption inside OneDrive
+### At work
 
-## Projects & evidence
+*Company projects are described without names of the company, its customers or suppliers.*
 
-### ei.cfg edition selection skip
-<!-- graphify-evidence-id: afb2d5e5e6f1 -->
+- [Central collector for system administrator access logs](https://alesop95.github.io/projects/en/company/admin-access-log-collector/) (09/2026 - ongoing): I designed the integrity chain: log batches linked to RFC 3161 timestamps, verified, sealed and copied to a separate store that is read back. Tests include mutations introduced on purpose to check that the controls catch them.
+- [Cryptographic integrity attestation of received documents and translations](https://alesop95.github.io/projects/en/company/document-integrity-attestation/) (10/2026 - ongoing): I chose and prototyped a hash-chained register anchored to an external RFC 3161 timestamp, instead of a key held in-house, and signed the program with Authenticode. It remains a proposal, not adopted.
+- [Documented acquisition of conversations with chain of custody](https://alesop95.github.io/projects/en/company/conversation-evidence-acquisition/) (11/2026 - ongoing): I wrote the tool that acquires a conversation into five files, with a PDF report and a SHA-256 manifest whose fingerprint is kept apart. It stops before reading credentials until the mandate is signed, and the report states its limits.
+- [Mailbox export and archiving toolkit](https://alesop95.github.io/projects/en/company/mailbox-export-archiving-toolkit/) (06/2026, completed): I archived two shared mailboxes, proving completeness by item counts folder by folder and copying with SHA-256 checks. I also wrote a read-only-permission script for chat extraction. Emptying the mailboxes is a separate phase, not yet done.
+- [Assisted filling of security and privacy questionnaires and a company document base](https://alesop95.github.io/projects/en/company/security-questionnaire-compiler/) (08/2026 - ongoing): I wrote this pipeline alone: it fills customer security questionnaires from earlier answers. Code and data are kept apart, and an automatic check stops customer content from entering versioned files.
+- [Commercial data analysis from two management systems and email, with leads for the CRM](https://alesop95.github.io/projects/en/company/commercial-data-analysis-leads/) (11/2026 - ongoing): I set the data rules for this pipeline, built with a colleague: a dedicated server the data never leaves, read-only extractors on authorised mailboxes only, mail on an encrypted disk, access through personal SSH keys.
+- [Translation quality verification with local and API-based LLMs](https://alesop95.github.io/projects/en/company/translation-qa-verifier/) (10/2026 - ongoing): I handled the data-protection side of this web app, whose original code is another author's: reserved projects never go to the API model, sign-in uses the company account, and jobs are visible only to who started them and are not written to disk.
 
-- **Source**: `Clever Windows 11 formatting_c52d66b5.md`
-- **Graph community**: 0
+### Personal projects
 
-Forcing to install a specific Windows edition You can force the installation of that index (Pro) and create an ei.cfg or autounattend.xml file to avoid manual choice. If your ISO contains multiple edi
+- [telegram-drive-secure](https://alesop95.github.io/projects/en/personal/telegram-drive-secure/) (07/2026, paused): I designed the end-to-end client-side encryption module (Argon2id key derivation, chunked AEAD) but wrote none of it: the project is stopped for lack of a Rust toolchain. This page shows design only.
+- [e-scooter-diagnosys](https://alesop95.github.io/projects/en/personal/e-scooter-diagnosys/) (07/2025 - ongoing): I treated thirteen months of observations as evidence: photos and videos catalogued with hash and capture time, integrity checked by hash at every move, and personal data kept out of a public repository by a commit-blocking check.
+- [lettore-doc](https://alesop95.github.io/projects/en/personal/lettore-doc/) (05/2026 - ongoing): I built the sanitising gate that strips residual sensitive data before anything reaches the public site, with the anonymisation map applied before the single write point and a human review of the diff. Source documents stay on the machine.
+- [template-claude-developing](https://alesop95.github.io/projects/en/personal/template-claude-developing/) (06/2026 - ongoing): The template I maintain carries a rule and a checking tool for anonymisation of publishable files, and a rule that keeps personal documents from being read without an express request. I use it on about thirty personal repositories.
+- [my-wedding-day](https://alesop95.github.io/projects/en/personal/my-wedding-day/) (04/2026 - ongoing): On this app, which holds real guests' data, I wrote the Firestore security rules with tests on the emulator, server-side login with role tokens, rate limiting and App Check, and closed the findings of a security audit I ran in July.
 
-*Technology stack: to be enriched from source document.*
+### Earlier work
 
-### BIOS boot device selection: SATA PM-SAMSUNG HD502HJ vs SATA SS-KINGSTON SV300S37A240G
-<!-- graphify-evidence-id: 3ec227a20cc7 -->
+*From work documents that predate the project repositories; no public page to link.*
 
-- **Source**: `photo_2025-05-14_08-58-28.jpg`
-- **Graph community**: 8
-
-*Evidence text to be enriched from source document.*
-
-*Technology stack: to be enriched from source document.*
-
-### AMI BIOS Setup Boot - Hard Disk Drives order (1st Drive Samsung, 2nd Drive Kingston SSD)
-<!-- graphify-evidence-id: 0a191079dce8 -->
-
-- **Source**: `photo_2025-05-14_13-27-08.jpg`
-- **Graph community**: 8
-
-*Evidence text to be enriched from source document.*
-
-*Technology stack: to be enriched from source document.*
-
-### Windows 11 OOBE: Crea una password molto facile da ricordare (local account password)
-<!-- graphify-evidence-id: 7fdc1d8d51a2 -->
-
-- **Source**: `4. Immetti password.png`
-- **Graph community**: 5
-
-*Evidence text to be enriched from source document.*
-
-*Technology stack: to be enriched from source document.*
-
-### Connessione LAN: stessa subnet 192.168.1.x + ipconfig target
-<!-- graphify-evidence-id: bdbc8847422b -->
-
-- **Source**: `abilitare RDP in Windows 11 sul PC che deve essere controllato_e3346c46.md`
-- **Graph community**: 4
-
-*Evidence text to be enriched from source document.*
-
-*Technology stack: to be enriched from source document.*
-
-### Vincolo: account locale RDP richiede password
-<!-- graphify-evidence-id: b773ee904856 -->
-
-- **Source**: `abilitare RDP in Windows 11 sul PC che deve essere controllato_e3346c46.md`
-- **Graph community**: 4
-
-*Evidence text to be enriched from source document.*
-
-*Technology stack: to be enriched from source document.*
-
-### Workaround: password digitata a mano (SecuExtender non riconosce paste)
-<!-- graphify-evidence-id: c20e70463964 -->
-
-- **Source**: `BREVE GUIDA PER LA CONNESSIONE DA REMOTO ALLA VPN AZIENDALE_61963cdc.md`
-- **Graph community**: 4
-
-*Evidence text to be enriched from source document.*
-
-*Technology stack: to be enriched from source document.*
-
-### Self-Service Password Reset in combined registration
-<!-- graphify-evidence-id: 09623ac34fe4 -->
-
-- **Source**: `Authenticator e Entra ID.txt`
-- **Graph community**: 4
-
-L’immagine mostra una schermata in cui viene richiesto il codice generato da Microsoft Authenticator, ma sul dispositivo nuovo non appare alcun account configurato. Questo scenario, unito all’errore 5
-
-*Technology stack: to be enriched from source document.*
-
-### Configurazione autenticazione Windows
-<!-- graphify-evidence-id: 4ee54dd96032 -->
-
-- **Source**: `Configurazione-autenticazione-Windows.md`
-- **Graph community**: 2
-
-Seguire “Configurazione computer->Impostazioni di Windows->Impostazioni di sicurezza->Criteri account” Cliccare con il tasto destro su Criteri password->Apri Qui si possono impostare i criteri per le
-
-*Technology stack: to be enriched from source document.*
-
-### Spazio cloud dedicato / OneDrive
-<!-- graphify-evidence-id: 0b6b18534f23 -->
-
-- **Source**: `Regolamento-utilizzo-strumenti-informatici.md`
-- **Graph community**: 1
-
-1. PRINCIPI GENERALI Il presente documento ha l’obiettivo di regolamentare l’accesso alla postazione di lavoro, l’utilizzo del telefono cellulare, di internet e della posta elettronica per gli utent
-
-*Technology stack: to be enriched from source document.*
-
-### netplwiz (Account utente Windows)
-<!-- graphify-evidence-id: a9ff484f1ac4 -->
-
-- **Source**: `Configurazione-autenticazione-Windows.md`
-- **Graph community**: 2
-
-Per impostare le caratteristiche della password su PC con SO Windows: Premere WIN+R digitare netplwiz e cliccare OK Cliccare su Avanzate>Avanzate Poi selezionare Utenti. Dalla lista di utenti tasto si
-
-*Technology stack: to be enriched from source document.*
-
-### Complessita' password (maiuscola, minuscola, numero, punteggiatura)
-<!-- graphify-evidence-id: 56c641898846 -->
-
-- **Source**: `Risposte-audit-autenticazione-policy.md`
-- **Graph community**: 2
-
-Question 29: Has the Sub-contractor defined, documented, and maintained a policy dealing with aspects such as authentication and user and password management (e.g., management of password length, comp
-
-*Technology stack: to be enriched from source document.*
-
+- (2026) I studied the NIS2 directive and mapped its domains onto the ISO/IEC 27001 controls, covering governance, asset management, technical controls and supplier security. This is a reading exercise, not an audit.
+- (2025-2026) I worked on the procedure for personal data breaches (register, notification to the authority within 72 hours) and on a data protection impact assessment built on the EDPB template for an AI platform.

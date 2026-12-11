@@ -1,0 +1,21 @@
+{
+  "id": "ops-mon",
+  "intro": {
+    "en": "I build monitoring and logging for the infrastructure I look after as IT Manager of a language services company. The tools are mine, written in PowerShell and Python: a daily mailbox monitor with a history database and threshold alerts, a snapshot script that reads the hypervisor API and compares the result with the documented network topology, and a central collector for system administrators' access logs.\n\nI design them so that the evidence is kept apart from the people it concerns, and I test them source by source, not only with local tests. I do not use a commercial monitoring suite in these projects, so I describe custom tooling rather than platform administration.",
+    "it": "Costruisco monitoraggio e raccolta log per l'infrastruttura che seguo come IT Manager di un'azienda di servizi linguistici. Gli strumenti sono miei, scritti in PowerShell e Python: un monitor giornaliero delle caselle con database storico e avvisi a soglia, uno script di snapshot che interroga l'API dell'hypervisor e confronta il risultato con la topologia di rete documentata, e un collettore centrale degli accessi degli amministratori di sistema.\n\nLi progetto in modo che la prova sia custodita separatamente da chi ne è oggetto, e li collaudo sorgente per sorgente oltre che con prove locali. In questi progetti non uso una suite di monitoraggio commerciale, quindi descrivo strumenti su misura e non l'amministrazione di una piattaforma.",
+    "es": "Construyo monitorización y recogida de registros para la infraestructura que superviso como IT Manager de una empresa de servicios lingüísticos. Las herramientas son mías, escritas en PowerShell y Python: un monitor diario de buzones con base de datos histórica y alertas por umbral, un script de instantánea que consulta la API del hipervisor y compara el resultado con la topología de red documentada, y un colector central de los accesos de los administradores de sistemas.\n\nLas diseño para que la prueba la custodie alguien distinto de quien es objeto de ella, y las pruebo fuente por fuente, además de con pruebas locales. En estos proyectos no uso una suite de monitorización comercial, así que describo herramientas a medida y no la administración de una plataforma."
+  },
+  "strumenti": [
+    "Python",
+    "PowerShell",
+    "Proxmox VE REST API",
+    "systemd",
+    "Debian",
+    "SQLite",
+    "pytest",
+    "RFC 3161",
+    "SHA-256",
+    "Windows Task Scheduler",
+    "Microsoft Graph"
+  ]
+}

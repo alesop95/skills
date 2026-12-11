@@ -1,0 +1,26 @@
+{
+ "id": "hw",
+ "intro": {
+  "en": "My hardware background comes from electronic engineering: my bachelor's thesis measured the clock drift of an Arduino and an STM32 board against GPS time, with firmware on Contiki OS and the STM HAL. Since then I have worked on hardware as a personal activity, not as a profession.\n\nThe projects are of three kinds. I read and repair data on consumer devices, such as game cartridges and consoles, with documented procedures. I reverse engineer a commercial headphone amplifier from datasheets, board photos and observed behaviour, with an explicit line between what is observed and what is hypothesis. I assemble and document capture chains and device customizations, such as a VHS digitization chain and a phone with a custom operating system. I also designed a wearable gesture controller based on a micro:bit in a group project. I have not designed boards or written production firmware.",
+  "it": "La mia base nell'hardware viene da ingegneria elettronica: la tesi triennale ha misurato la deriva dell'orologio di una scheda Arduino e di una STM32 rispetto al tempo GPS, con firmware su Contiki OS e HAL di STM. Da allora lavoro sull'hardware come attività personale, non come professione.\n\nI progetti sono di tre tipi. Leggo e ripristino dati su dispositivi di consumo, come cartucce e console da gioco, con procedure documentate. Faccio reverse engineering di un amplificatore per cuffie commerciale da datasheet, fotografie della scheda e comportamento osservato, con una linea esplicita fra ciò che è osservato e ciò che è ipotesi. Assemblo e documento catene di acquisizione e personalizzazioni di dispositivi, come una catena per digitalizzare VHS e un telefono con sistema operativo alternativo. In un progetto di gruppo ho anche realizzato un controller gestuale indossabile con micro:bit. Non ho progettato schede né scritto firmware di produzione.",
+  "es": "Mi base en hardware viene de la ingeniería electrónica: mi trabajo de fin de grado midió la deriva del reloj de una placa Arduino y de una STM32 frente al tiempo GPS, con firmware sobre Contiki OS y la HAL de STM. Desde entonces trabajo con hardware como actividad personal, no como profesión.\n\nLos proyectos son de tres tipos. Leo y restauro datos en dispositivos de consumo, como cartuchos y consolas de juegos, con procedimientos documentados. Hago ingeniería inversa de un amplificador de auriculares comercial a partir de hojas de datos, fotografías de la placa y comportamiento observado, con una línea explícita entre lo observado y lo hipotético. Monto y documento cadenas de captura y personalizaciones de dispositivos, como una cadena para digitalizar VHS y un teléfono con sistema operativo alternativo. En un proyecto de grupo también realicé un controlador gestual vestible con micro:bit. No he diseñado placas ni escrito firmware de producción."
+ },
+ "strumenti": [
+  "Arduino",
+  "STM32 (HAL)",
+  "Contiki OS",
+  "BBC micro:bit",
+  "C++",
+  "Python",
+  "pySerial",
+  "SPICE",
+  "LaTeX (circuitikz)",
+  "ADB",
+  "LineageOS",
+  "OBS Studio",
+  "FreeCAD",
+  "Akabak",
+  "Web Bluetooth",
+  "MATLAB"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "docs",
+ "intro": {
+  "en": "I treat documentation as part of the system it describes. At work I keep the network documentation as a versioned repository with structured sheets, a chronological timeline of interventions and a topology in JSON from which the network map is generated, checked against snapshots of the real infrastructure. I also introduced decision records, technical sheets tied to the code and a versioned project memory in a product team, which adopted them.\n\nIn personal projects I apply the same method: decision registers, step-by-step operation logs, source registers that say what was read and what was only catalogued, and a reusable template that keeps a project's state recoverable between sessions. I also write long technical texts in LaTeX, such as a mathematical treatise and a book toolchain. Much of this writing is done with AI assistants under my control over commits and decisions. I do not work as a professional technical writer.",
+  "it": "Considero la documentazione parte del sistema che descrive. In azienda tengo la documentazione della rete come repository versionato con schede strutturate, una timeline cronologica degli interventi e una topologia in JSON da cui si genera la mappa di rete, verificata contro snapshot dell'infrastruttura reale. In un team di prodotto ho introdotto anche registri delle decisioni, schede tecniche legate al codice e una memoria di progetto versionata, che il team ha adottato.\n\nNei progetti personali applico lo stesso metodo: registri delle decisioni, diari operativi passo per passo, registri delle fonti che dicono che cosa è stato letto e che cosa soltanto catalogato, e un template riusabile che mantiene recuperabile lo stato di un progetto fra una sessione e l'altra. Scrivo anche testi tecnici lunghi in LaTeX, come una trattazione matematica e la toolchain di un libro. Molta di questa scrittura avviene con assistenti di IA, con me che controllo commit e decisioni. Non lavoro come technical writer di professione.",
+  "es": "Considero la documentación parte del sistema que describe. En la empresa mantengo la documentación de la red como un repositorio versionado con fichas estructuradas, una cronología de intervenciones y una topología en JSON de la que se genera el mapa de red, contrastada con instantáneas de la infraestructura real. En un equipo de producto introduje además registros de decisiones, fichas técnicas ligadas al código y una memoria de proyecto versionada, que el equipo adoptó.\n\nEn proyectos personales aplico el mismo método: registros de decisiones, diarios operativos paso a paso, registros de fuentes que dicen qué se leyó y qué solo se catalogó, y una plantilla reutilizable que mantiene recuperable el estado de un proyecto entre sesiones. También escribo textos técnicos largos en LaTeX, como un tratado matemático y la cadena de herramientas de un libro. Gran parte de esta escritura se hace con asistentes de IA, con control mío sobre commits y decisiones. No trabajo como redactor técnico profesional."
+ },
+ "strumenti": [
+  "Markdown",
+  "LaTeX (LuaLaTeX",
+  "memoir",
+  "biblatex)",
+  "MkDocs",
+  "Git",
+  "Architecture Decision Records",
+  "Mermaid",
+  "SVG",
+  "JSON",
+  "Python",
+  "PowerShell",
+  "LilyPond",
+  "TinyTeX",
+  "Obsidian",
+  "Claude Code"
+ ]
+}

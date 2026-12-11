@@ -2,95 +2,34 @@
 
 Sei nella cartella **pubblica** `skills-repo` (GitHub: alesop95/skills). Tutto ciò che scrivi qui finisce online su `alesop95.github.io/skills/`.
 
-Il motore privato che alimenta questo repo è `E:\lettore-doc`.
+Dal 2026-12-10 le pagine si generano dalla mappa progetti-competenze (ADR-023 di my-cv): la tassonomia, la mappa pagina -> competenze e le righe di prova per coppia stanno in `data/competenze.json` del repository projects, accanto a questo (variabile `PROJECTS_REPO`, predefinito `../projects`), i testi di apertura di ogni competenza in `contenuti/competenze/<id>.json` qui. lettore-doc non alimenta più le pagine pubbliche.
 
 ---
 
 ## Regola fondamentale
 
-**Non scrivere mai dati sensibili** (nomi di clienti, codici progetto interni, indirizzi, importi specifici). I contenuti qui sono già stati anonimizzati da `export_to_taxonomy.py`. Se devi aggiungere testo manualmente, usa la stessa logica: aziende → "un'azienda del settore manifatturiero", nomi → ometti.
+**Non scrivere mai dati sensibili** (nomi di aziende, clienti, fornitori, persone, codici progetto interni, indirizzi, importi, credenziali). I progetti aziendali entrano solo con l'etichetta anonima della loro pagina sul sito projects. Ogni testo nuovo si scrive o si rilegge a mano, mai estratto in automatico da documenti.
 
 ---
 
-## Struttura della tassonomia
+## Come si aggiorna
 
-Ristrutturato il 2026-07-14: le Capability tecniche sono passate sotto `docs/technical/` (prima stavano alla radice di `docs/`) per lasciare spazio a una sezione separata `docs/soft/` per le soft skills, richiesta esplicitamente per alleggerire la sezione "Soft skills" del CV. La regola "non modificare la tabella Domain/Capability" di `docs/index.md` riguarda l'identita' e l'ordine dei Domain, non il path letterale dei link: quando le Capability si spostano, i link **vanno aggiornati**, altrimenti la build `--strict` fallisce (broken link). Gli URL tecnici pre-esistenti citati nel CV (`main.tex`) sono stati aggiornati in blocco per riflettere il nuovo prefisso `technical/`, quindi questo e' l'unico cambio di questo tipo previsto: non ripeterlo senza necessita', dato che ogni spostamento successivo richiederebbe un altro giro di aggiornamento dei link esterni.
-
-```
-docs/
-├── index.md                     homepage - non modificare la tabella Domain/Capability
-├── technical/                    Capability tecniche (schema fisso a 4 H2, vedi sotto)
-│   ├── infrastructure/           Domain
-│   │   ├── infrastructure-virtualization.md
-│   │   ├── networking-engineering-security.md
-│   │   └── backup-disaster-recovery.md
-│   ├── security/
-│   ├── cloud/
-│   ├── software-engineering/
-│   ├── data/
-│   ├── it-operations/
-│   └── management/
-├── soft/                         Soft skills, testo libero raggruppato per tema, NON segue
-│   └── index.md                  lo schema a 4 H2 e non ha <!-- graphify-evidence-id -->:
-│                                  non fa parte della pipeline automatica di export_to_taxonomy.py.
-└── graphify-out/
-    └── graph.html               Knowledge Graph interattivo (non modificare)
+```powershell
+python scripts/genera_competenze.py           # rigenera pagine, home, nav e traduzioni del nav
+python scripts/genera_competenze.py --check   # esce con 1 se qualcosa è da rigenerare o se una pagina di projects non ha competenze
 ```
 
----
+I file sotto `docs/technical/` e `docs/index*.md` e il blocco fra marcatori di `mkdocs.yml` sono generati: si modifica la fonte e si rigenera. Ogni competenza ha tre file, inglese senza suffisso (lingua di default, URL già citati nel CV) e `.it.md`, `.es.md`. Le tredici pagine della tassonomia precedente che non esistono più restano come rimando alla competenza in cui sono confluite (`RIMANDI` nel generatore), perché i loro indirizzi possono essere stati condivisi. Il controllo `--check` gira all'apertura di ogni sessione di my-cv.
 
-## Schema fisso di ogni Capability page
+Per aggiungere un progetto: in `projects/data/competenze.json` si aggiunge la pagina alla `mappa` con le competenze che dimostra e una riga di prova per competenza in tre lingue sotto `prove`, poi si rigenera qui. Per aggiungere una competenza: si aggiunge a `competenze` con un percorso stabile, si scrive `contenuti/competenze/<id>.json` e si rigenera.
 
-Ogni `.md` ha **quattro H2 in ordine invariato**:
-
-```markdown
-## Overview
-[prosa 3-6 righe - scritta manualmente, non sovrascrivere]
-
-## Technologies & tools
-[elenco con versioni - scritto manualmente, non sovrascrivere]
-
-## Responsibilities & operational scope
-[responsabilità - scritto manualmente, non sovrascrivere]
-
-## Projects & evidence
-[iniettato automaticamente da export_to_taxonomy.py]
-[ogni entry è un H3 con commento HTML <!-- graphify-evidence-id: xxx -->]
-[NON rimuovere i commenti HTML: sono l'ancora di idempotenza]
-```
-
-**Puoi modificare liberamente** Overview, Technologies & tools, Responsibilities. **Non rimuovere mai** i commenti `<!-- graphify-evidence-id: ... -->` in Projects & evidence.
-
----
-
-## Aggiungere una nuova Capability manualmente
-
-1. Creare `docs/technical/<domain>/<slug>.md` con lo schema a quattro H2
-2. Aggiungere la riga al `mkdocs.yml` sotto il Domain corretto (dentro la voce "Technical"):
-   ```yaml
-   - Nome Capability: technical/<domain>/<slug>.md
-   ```
-3. `git add docs\technical\<domain>\<slug>.md mkdocs.yml`
-4. `git commit -m "Add capability: <Nome Capability>"`
-5. `git push` - deploy automatico in ~1 minuto
-
----
-
-## Obsidian e Knowledge Graph
-
-`docs/` aperta come vault in Obsidian permette di navigare la tassonomia in locale e di visualizzare il Knowledge Graph interattivo (`graphify-out/graph.html`) come tab nativo via plugin Embed HTML. Per plugin, uso ortogonale di graphify, flusso di rigenerazione e pubblicazione vedere `OBSIDIAN.md` nella root.
+`docs/soft/index.md` e `docs/graphify-out/` restano della pipeline precedente e non sono più linkati dalla home: da rivedere o togliere.
 
 ---
 
 ## Deploy
 
-Ogni `git push` su `main` trigga GitHub Actions che esegue `mkdocs build --strict` e pubblica su Pages. Se la build fallisce (X rossa nelle Actions), controllare link rotti o riferimenti a file non esistenti.
-
-```powershell
-git add docs\
-git commit -m "Messaggio descrittivo"
-git push
-```
+Ogni `git push` su `main` trigga GitHub Actions che esegue `mkdocs build --strict` e pubblica su Pages. Le pagine generate si committano, perché la CI non vede il repository projects.
 
 ---
 

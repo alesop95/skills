@@ -1,0 +1,26 @@
+{
+ "id": "cloud",
+ "intro": {
+  "en": "My cloud work is on personal projects, at small scale and mostly on free tiers. I built two web applications on Firebase, with Firestore, Authentication, Cloud Functions and Hosting; for one of them I describe the Google services of development and production as Terraform code, with a plan read before every apply.\n\nI run a self-hosted password manager on an Oracle Cloud Always Free VM, with automatic TLS, dynamic DNS and encrypted backups on object storage, authenticated by the instance itself. I prepared an application for Cloudflare Workers and another web app on the same platform, but neither is online yet.\n\nAt work I use cloud services as administrator (mail, telephony, a cloud-managed network console) and a cloud server for the company website, which is not published yet. I hold no cloud certifications.",
+  "it": "Il mio lavoro sul cloud sta nei progetti personali, su piccola scala e per lo più su piani gratuiti. Ho costruito due applicazioni web su Firebase, con Firestore, Authentication, Cloud Functions e Hosting; per una di esse descrivo i servizi Google di sviluppo e produzione come codice Terraform, con un piano letto prima di ogni applicazione.\n\nGestisco un password manager self-hosted su una VM Oracle Cloud Always Free, con TLS automatico, DNS dinamico e backup cifrati su object storage, autenticati dall'istanza stessa. Ho preparato un'applicazione per Cloudflare Workers e un'altra web app sulla stessa piattaforma, ma nessuna delle due è ancora in rete.\n\nIn azienda uso servizi cloud da amministratore (posta, telefonia, una console di rete gestita da cloud) e un server cloud per il sito aziendale, non ancora pubblicato. Non ho certificazioni cloud.",
+  "es": "Mi trabajo en la nube está en proyectos personales, a pequeña escala y sobre todo con planes gratuitos. Construí dos aplicaciones web sobre Firebase, con Firestore, Authentication, Cloud Functions y Hosting; en una de ellas describo los servicios de Google de desarrollo y producción como código Terraform, con un plan leído antes de cada aplicación.\n\nMantengo un gestor de contraseñas autoalojado en una VM Oracle Cloud Always Free, con TLS automático, DNS dinámico y copias cifradas en almacenamiento de objetos, autenticadas por la propia instancia. Preparé una aplicación para Cloudflare Workers y otra aplicación web en la misma plataforma, pero ninguna está aún en línea.\n\nEn el trabajo uso servicios en la nube como administrador (correo, telefonía, una consola de red gestionada desde la nube) y un servidor en la nube para el sitio web de la empresa, aún no publicado. No tengo certificaciones en la nube."
+ },
+ "strumenti": [
+  "Firebase (Firestore",
+  "Authentication",
+  "Cloud Functions",
+  "Hosting)",
+  "Terraform",
+  "Google Cloud (Secret Manager",
+  "Cloud Scheduler)",
+  "Oracle Cloud Always Free",
+  "Oracle Object Storage",
+  "Cloudflare Workers",
+  "Render",
+  "GitHub Actions",
+  "rclone",
+  "Caddy",
+  "Docker Compose",
+  "deSEC"
+ ]
+}

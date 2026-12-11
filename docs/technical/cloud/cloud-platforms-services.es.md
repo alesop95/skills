@@ -1,0 +1,21 @@
+# Plataformas y servicios en la nube
+
+Mi trabajo en la nube está en proyectos personales, a pequeña escala y sobre todo con planes gratuitos. Construí dos aplicaciones web sobre Firebase, con Firestore, Authentication, Cloud Functions y Hosting; en una de ellas describo los servicios de Google de desarrollo y producción como código Terraform, con un plan leído antes de cada aplicación.
+
+Mantengo un gestor de contraseñas autoalojado en una VM Oracle Cloud Always Free, con TLS automático, DNS dinámico y copias cifradas en almacenamiento de objetos, autenticadas por la propia instancia. Preparé una aplicación para Cloudflare Workers y otra aplicación web en la misma plataforma, pero ninguna está aún en línea.
+
+En el trabajo uso servicios en la nube como administrador (correo, telefonía, una consola de red gestionada desde la nube) y un servidor en la nube para el sitio web de la empresa, aún no publicado. No tengo certificaciones en la nube.
+
+## Herramientas y tecnologías
+
+Firebase (Firestore, Authentication, Cloud Functions, Hosting), Terraform, Google Cloud (Secret Manager, Cloud Scheduler), Oracle Cloud Always Free, Oracle Object Storage, Cloudflare Workers, Render, GitHub Actions, rclone, Caddy, Docker Compose, deSEC.
+
+## Dónde se ve
+
+### Proyectos personales
+
+- [pw-manager](https://alesop95.github.io/projects/es/personal/pw-manager/) (06/2026 - en curso): Un Vaultwarden autoalojado en una VM Oracle Cloud Always Free: TLS automático con Caddy, DNS dinámico y copias cifradas en almacenamiento de objetos con rclone, autenticado por la instancia. La dimensioné tras pasar de ARM a x86 por falta de capacidad. En uso real.
+- [civitanext](https://alesop95.github.io/projects/es/personal/civitanext/) (07/2026 - en curso): Una aplicación Next.js preparada para Cloudflare Workers, con la CI que también la arranca en ese entorno. No está en producción: la elección del alojamiento está suspendida y quedan por configurar almacenamiento, correo y notificaciones. Muestra preparación, no operación.
+- [holiday-template](https://alesop95.github.io/projects/es/personal/holiday-template/) (06/2026 - en curso): Un solo proyecto Firebase compartido, con Firestore y Hosting, para varios viajes separados por un identificador y un sitio de Hosting propio por viaje. Los servicios Python son solo locales y hay un blueprint para Render preparado; no están publicados.
+- [real-estate](https://alesop95.github.io/projects/es/personal/real-estate/) (08/2026 - en curso): Una aplicación web en Cloudflare (un Worker con rutas autorizadas y una interfaz React) está en desarrollo en una rama aparte y aún no está en línea. Prueba menor: el proyecto es sobre todo un motor de cálculo local.
+- [my-wedding-day](https://alesop95.github.io/projects/es/personal/my-wedding-day/) (04/2026 - en curso): Una aplicación web para una boda con backend solo Firebase (Firestore, Authentication, Cloud Functions, Hosting) y sin servidor propio. Los servicios de Google de los dos entornos son código Terraform, con plan leído antes de aplicar. La construí con un agente de código.

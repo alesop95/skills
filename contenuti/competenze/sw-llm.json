@@ -1,0 +1,24 @@
+{
+ "id": "sw-llm",
+ "intro": {
+  "en": "I work with language models as components of working software, in the company where I am IT Manager and in personal projects. At work I built and measured local setups: an internal assistant that answers on company documents without sending them to external services, a translation quality checker that runs a local model first and an API model as a reserve, and a GPU benchmark with a whitepaper.\n\nIn personal projects I use models through retrieval, tool servers (MCP) and local transcription pipelines, and I build with Claude Code every day. The level is applied engineering: I design the pipeline, the data boundaries and the measurements. Some of this work is still in test or stopped, and I say so on each page. I do not train models.",
+  "it": "Uso i modelli linguistici come componenti di software funzionante, nell'azienda dove sono IT Manager e nei progetti personali. In azienda ho costruito e misurato impianti locali: un assistente interno che risponde sulla documentazione aziendale senza inviarla a servizi esterni, un verificatore di qualità delle traduzioni che usa prima un modello locale e tiene un modello via API di riserva, e un benchmark su GPU con whitepaper.\n\nNei progetti personali uso i modelli con il recupero di documenti (RAG), con server di strumenti (MCP) e con pipeline di trascrizione locale, e sviluppo ogni giorno con Claude Code. Il livello è ingegneria applicata: progetto la pipeline, i confini dei dati e le misure. Una parte di questo lavoro è ancora in prova o ferma, e lo dico in ogni pagina. Non addestro modelli.",
+  "es": "Uso los modelos de lenguaje como componentes de software en funcionamiento, en la empresa donde soy IT Manager y en proyectos personales. En la empresa he construido y medido instalaciones locales: un asistente interno que responde sobre la documentación corporativa sin enviarla a servicios externos, un verificador de calidad de traducciones que usa primero un modelo local y deja un modelo por API de reserva, y un benchmark en GPU con whitepaper.\n\nEn los proyectos personales uso los modelos con recuperación de documentos (RAG), con servidores de herramientas (MCP) y con pipelines de transcripción local, y desarrollo cada día con Claude Code. El nivel es ingeniería aplicada: diseño la pipeline, los límites de los datos y las mediciones. Parte de este trabajo sigue en prueba o parado, y lo digo en cada página. No entreno modelos."
+ },
+ "strumenti": [
+  "Ollama",
+  "Anthropic API",
+  "Claude Code",
+  "Qdrant",
+  "bge-m3",
+  "n8n",
+  "Model Context Protocol (MCP)",
+  "WhisperX",
+  "SQLite FTS5",
+  "FastAPI",
+  "Python",
+  "spaCy",
+  "LaTeX",
+  "NVIDIA CUDA"
+ ]
+}
