@@ -22,8 +22,8 @@ Proxmox VE, PowerShell, AutoHotkey, Windows Task Scheduler, robocopy, age, rclon
 ### Proyectos personales
 
 - [sync-dev](https://alesop95.github.io/projects/es/personal/sync-dev/) (06/2026 - en curso): Copia local de mis proyectos de desarrollo solo con herramientas nativas de Windows: instantáneas con fecha mediante robocopy, retención por ventana y comprobaciones de modelo, salud y espacio del disco en cada copia. Escribí pruebas de regresión y un código de salida por fallo.
-- [home-lab-cybersec-networking](https://alesop95.github.io/projects/es/personal/home-lab-cybersec-networking/) (01/2026 - en curso): Estoy montando un NAS TrueNAS SCALE con pool ZFS en espejo a partir de cuatro equipos de sobremesa retirados, y planifiqué el crecimiento del pool y la exportación y recuperación de la configuración del sistema. Las pruebas de recuperación están planificadas, aún no hechas.
-- [pw-manager](https://alesop95.github.io/projects/es/personal/pw-manager/) (06/2026 - en curso): Copias de la base de datos de un Vaultwarden autoalojado: copia coherente de SQLite, cifrado con age, subida a almacenamiento de objetos con rclone y retención de 30 días. Verifiqué la recuperación de la clave SSH desde el paquete cifrado tras reiniciar la VM.
+- [home-lab-cybersec-networking](https://alesop95.github.io/projects/es/personal/home-lab-cybersec-networking/) (01/2026 - en curso): Instalé un NAS TrueNAS SCALE sobre hardware retirado, con un pool ZFS en espejo sobre dos NVMe, y planifiqué el crecimiento del pool y la exportación y recuperación de la configuración del sistema. Las pruebas de recuperación están planificadas, aún no hechas.
+- [pw-manager](https://alesop95.github.io/projects/es/personal/pw-manager/) (06/2026, en pausa): Copias de la base de datos de un Vaultwarden autoalojado: copia coherente de SQLite, cifrado con age, subida a almacenamiento de objetos con rclone y retención de 30 días. Verifiqué la recuperación de la clave SSH desde el paquete cifrado tras reiniciar la VM.
 
 ### Experiencia anterior
 

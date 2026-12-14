@@ -22,8 +22,8 @@ Proxmox VE, PowerShell, AutoHotkey, Windows Task Scheduler, robocopy, age, rclon
 ### Personal projects
 
 - [sync-dev](https://alesop95.github.io/projects/en/personal/sync-dev/) (06/2026 - ongoing): A local backup of my development projects with only Windows native tools: dated snapshots with robocopy, window retention, and checks on disk model, health and free space before and after each copy. I wrote regression tests and distinct exit codes for each failure.
-- [home-lab-cybersec-networking](https://alesop95.github.io/projects/en/personal/home-lab-cybersec-networking/) (01/2026 - ongoing): I am assembling a TrueNAS SCALE NAS with a mirrored ZFS pool from four decommissioned desktops, and planned how the pool grows and how the system configuration is exported and recovered. Recovery tests are planned, not yet done.
-- [pw-manager](https://alesop95.github.io/projects/en/personal/pw-manager/) (06/2026 - ongoing): Database backups of a self-hosted Vaultwarden: consistent SQLite copy, age encryption, upload to cloud object storage with rclone and 30-day retention. I verified the recovery of the SSH key from the encrypted bundle after a VM reboot.
+- [home-lab-cybersec-networking](https://alesop95.github.io/projects/en/personal/home-lab-cybersec-networking/) (01/2026 - ongoing): I installed a TrueNAS SCALE NAS on decommissioned hardware, with a ZFS pool mirrored on two NVMe drives, and planned how the pool grows and how the system configuration is exported and recovered. Recovery tests are planned, not yet done.
+- [pw-manager](https://alesop95.github.io/projects/en/personal/pw-manager/) (06/2026, paused): Database backups of a self-hosted Vaultwarden: consistent SQLite copy, age encryption, upload to cloud object storage with rclone and 30-day retention. I verified the recovery of the SSH key from the encrypted bundle after a VM reboot.
 
 ### Earlier work
 
