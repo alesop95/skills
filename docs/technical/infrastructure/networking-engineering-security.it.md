@@ -4,6 +4,8 @@ In azienda sono il responsabile tecnico della rete: decido le modifiche e le app
 
 Seguo anche il collegamento IPsec con un datacenter esterno. La topologia sta in un file JSON versionato, da cui si generano la mappa di rete e le verifiche di deriva contro gli snapshot degli apparati. La documentazione è scritta con agenti di IA sotto il mio controllo.
 
+Ho scritto procedure proprie sulla gestione dei domini: DNS, autenticazione della posta con SPF, DKIM e DMARC, certificati wildcard e migrazione di siti e hosting.
+
 Fuori dal lavoro ho progettato una rete domestica segmentata con OPNsense e VLAN 802.1Q. Quella è solo progettazione: il firewall ha il sistema operativo installato, ma la rete non è ancora configurata.
 
 ## Strumenti e tecnologie

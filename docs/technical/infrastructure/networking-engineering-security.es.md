@@ -4,6 +4,8 @@ En el trabajo soy el responsable técnico de la red: decido los cambios y los ap
 
 También sigo el enlace IPsec con un centro de datos externo. La topología vive en un archivo JSON versionado, del que se generan el mapa de red y las comprobaciones de desviación frente a las instantáneas de los equipos. La documentación se escribe con agentes de IA bajo mi control.
 
+He escrito procedimientos propios sobre la gestión de dominios: DNS, autenticación del correo con SPF, DKIM y DMARC, certificados wildcard y migración de sitios y alojamiento.
+
 Fuera del trabajo diseñé una red doméstica segmentada con OPNsense y VLAN 802.1Q. Eso es solo diseño: el firewall tiene el sistema operativo instalado, pero la red aún no está configurada.
 
 ## Herramientas y tecnologías

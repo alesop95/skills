@@ -33,6 +33,7 @@ This site lists what I can do, competence by competence, and for each one the pr
 ## Data
 
 - [Data Engineering, Analytics & Reporting](technical/data/data-management-analytics-reporting.md): 15 projects
+- [Quantitative Finance, Taxation & Pension Planning](technical/data/quantitative-finance-tax-pension.md): 2 projects
 
 ## Audio, Embedded & Hardware
 

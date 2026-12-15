@@ -33,6 +33,7 @@ Questo sito elenca che cosa so fare, competenza per competenza, e per ognuna i p
 ## Dati
 
 - [Ingegneria dei dati, analisi e reportistica](technical/data/data-management-analytics-reporting.md): 15 progetti
+- [Finanza quantitativa, fiscalità e previdenza](technical/data/quantitative-finance-tax-pension.md): 2 progetti
 
 ## Audio, embedded e hardware
 

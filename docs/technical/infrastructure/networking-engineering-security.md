@@ -4,6 +4,8 @@ At work I am the technical owner of the network: I decide the changes and apply 
 
 I also follow the IPsec link to an external datacenter. The topology lives in a versioned JSON file that generates the network map and the drift checks against device snapshots. The documentation is written with AI agents under my control.
 
+I have written my own procedures for domain management: DNS, mail authentication with SPF, DKIM and DMARC, wildcard certificates, and site and hosting migration.
+
 Outside work I designed a segmented home network with OPNsense and 802.1Q VLANs. That one is design only: the firewall has its operating system installed, but the network is not configured yet.
 
 ## Tools and technologies

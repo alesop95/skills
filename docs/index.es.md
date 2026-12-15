@@ -33,6 +33,7 @@ Este sitio recoge lo que sé hacer, competencia por competencia, y para cada una
 ## Datos
 
 - [Ingeniería de datos, análisis e informes](technical/data/data-management-analytics-reporting.md): 15 proyectos
+- [Finanzas cuantitativas, fiscalidad y previsión](technical/data/quantitative-finance-tax-pension.md): 2 proyectos
 
 ## Audio, sistemas embebidos y hardware
 

@@ -53,6 +53,7 @@ nav:
     - Workflow Automation & API Integration: technical/software-engineering/workflow-automation-api-integration.md
   - Data:
     - Data Engineering, Analytics & Reporting: technical/data/data-management-analytics-reporting.md
+    - Quantitative Finance, Taxation & Pension Planning: technical/data/quantitative-finance-tax-pension.md
   - Audio, Embedded & Hardware:
     - Audio, Acoustics & DSP: technical/audio-embedded/audio-acoustics-dsp.md
     - Embedded Systems, Hardware & Reverse Engineering: technical/audio-embedded/embedded-hardware-reverse-engineering.md
@@ -136,6 +137,7 @@ plugins:
             "ERP & Business Applications": "ERP e applicazioni gestionali"
             "Workflow Automation & API Integration": "Automazione dei flussi e integrazione di API"
             "Data Engineering, Analytics & Reporting": "Ingegneria dei dati, analisi e reportistica"
+            "Quantitative Finance, Taxation & Pension Planning": "Finanza quantitativa, fiscalità e previdenza"
             "Audio, Acoustics & DSP": "Audio, acustica e DSP"
             "Embedded Systems, Hardware & Reverse Engineering": "Sistemi embedded, hardware e reverse engineering"
             "Technical Documentation & Knowledge Architecture": "Documentazione tecnica e architettura della conoscenza"
@@ -170,6 +172,7 @@ plugins:
             "ERP & Business Applications": "ERP y aplicaciones de gestión"
             "Workflow Automation & API Integration": "Automatización de flujos e integración de API"
             "Data Engineering, Analytics & Reporting": "Ingeniería de datos, análisis e informes"
+            "Quantitative Finance, Taxation & Pension Planning": "Finanzas cuantitativas, fiscalidad y previsión"
             "Audio, Acoustics & DSP": "Audio, acústica y DSP"
             "Embedded Systems, Hardware & Reverse Engineering": "Sistemas embebidos, hardware e ingeniería inversa"
             "Technical Documentation & Knowledge Architecture": "Documentación técnica y arquitectura del conocimiento"
