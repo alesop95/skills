@@ -4,11 +4,11 @@ In azienda ho configurato il backup delle macchine virtuali su un NAS di rete co
 
 Ho scritto uno script PowerShell che pilota con AutoHotkey l'esportatore delle memorie di traduzione, privo di interfaccia programmabile, creando cartelle datate con una politica di conservazione. Nel 2026 ho preparato sul NAS una condivisione cifrata per un nuovo export, il cui codice è di un collaboratore.
 
-Nei progetti personali ho costruito un backup locale con robocopy e controllo dell'identità del disco di destinazione, e backup cifrati con age copiati su object storage cloud per un password manager self-hosted, con un ripristino provato davvero. Un NAS domestico con pool ZFS in specchio è ancora in assemblaggio.
+Nei progetti personali ho costruito backup cifrati con age copiati su object storage cloud per un password manager self-hosted, con un ripristino provato davvero. Un NAS domestico con pool ZFS in specchio è ancora in assemblaggio.
 
 ## Strumenti e tecnologie
 
-Proxmox VE, PowerShell, AutoHotkey, Windows Task Scheduler, robocopy, age, rclone, SQLite, TrueNAS SCALE, ZFS.
+Proxmox VE, PowerShell, AutoHotkey, Windows Task Scheduler, age, rclone, SQLite, TrueNAS SCALE, ZFS.
 
 ## Dove si vede
 
@@ -21,7 +21,6 @@ Proxmox VE, PowerShell, AutoHotkey, Windows Task Scheduler, robocopy, age, rclon
 
 ### Progetti personali
 
-- [sync-dev](https://alesop95.github.io/projects/personal/sync-dev/) (06/2026 - in corso): Backup locale dei miei progetti con soli strumenti nativi di Windows: snapshot datati con robocopy, retention a finestra, controlli su modello, salute e spazio del disco prima e dopo ogni copia. Ho scritto test di regressione e un codice di uscita per ogni guasto.
 - [home-lab-cybersec-networking](https://alesop95.github.io/projects/personal/home-lab-cybersec-networking/) (01/2026 - in corso): Ho installato un NAS TrueNAS SCALE, su hardware dismesso, con un pool ZFS in specchio su due NVMe, e ho pianificato la crescita del pool e l'esportazione e il recupero della configurazione di sistema. Le prove di recupero sono pianificate, non ancora eseguite.
 - [pw-manager](https://alesop95.github.io/projects/personal/pw-manager/) (06/2026, fermo): Backup del database di un Vaultwarden self-hosted: copia coerente di SQLite, cifratura con age, upload su object storage cloud con rclone e retention a 30 giorni. Ho verificato il recupero della chiave SSH dal bundle cifrato dopo un riavvio della VM.
 

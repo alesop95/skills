@@ -6,7 +6,7 @@ Trabajo aislando la causa con mediciones antes de cambiar nada, por ejemplo sepa
 
 ## Herramientas y tecnologías
 
-Proxmox VE, Windows Server 2022, Ubuntu Server 24.04 LTS, Docker, PowerShell, robocopy, Windows Task Scheduler, IIS, MariaDB, VMware vSphere.
+Proxmox VE, Windows Server 2022, Ubuntu Server 24.04 LTS, Docker, PowerShell, Windows Task Scheduler, IIS, MariaDB, VMware vSphere.
 
 ## Dónde se ve
 
@@ -20,7 +20,6 @@ Proxmox VE, Windows Server 2022, Ubuntu Server 24.04 LTS, Docker, PowerShell, ro
 
 ### Proyectos personales
 
-- [sync-dev](https://alesop95.github.io/projects/es/personal/sync-dev/) (06/2026 - en curso): Una copia de seguridad personal para Windows hecha solo con herramientas nativas: robocopy, el Programador de tareas y PowerShell. Comprueba el disco de destino, la salud del volumen y el espacio antes de copiar y la reforcé tras fallos reales de disco.
 - [windows-status](https://alesop95.github.io/projects/es/personal/windows-status/) (06/2026 - en curso): Escribí el sistema que lleva un Windows 11 recién instalado a un estado aligerado y documentado: un único menú guía la imagen inicial, el perfil, la verificación de las herramientas y un debloat en dos fases, con scripts genéricos versionados y los datos de cada máquina fuera del repositorio.
 
 ### Experiencia anterior

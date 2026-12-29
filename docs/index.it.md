@@ -6,7 +6,7 @@ Questo sito elenca che cosa so fare, competenza per competenza, e per ognuna i p
 
 - [Progettazione e sicurezza delle reti](technical/infrastructure/networking-engineering-security.md): 2 progetti
 - [Infrastruttura e virtualizzazione](technical/infrastructure/infrastructure-virtualization.md): 8 progetti
-- [Backup, storage e disaster recovery](technical/infrastructure/backup-disaster-recovery.md): 5 progetti
+- [Backup, storage e disaster recovery](technical/infrastructure/backup-disaster-recovery.md): 4 progetti
 - [Piattaforme e servizi cloud](technical/cloud/cloud-platforms-services.md): 5 progetti
 
 ## Sicurezza
@@ -17,14 +17,14 @@ Questo sito elenca che cosa so fare, competenza per competenza, e per ognuna i p
 
 ## Operazioni IT
 
-- [Amministrazione di sistema e diagnosi dei guasti](technical/it-operations/system-administration.md): 5 progetti
+- [Amministrazione di sistema e diagnosi dei guasti](technical/it-operations/system-administration.md): 4 progetti
 - [Amministrazione di Microsoft 365](technical/it-operations/microsoft-365-business.md): 2 progetti
 - [Monitoraggio, raccolta log e gestione degli endpoint](technical/it-operations/monitoring-endpoint-management.md): 5 progetti
 
 ## Ingegneria del software
 
-- [Sviluppo full-stack](technical/software-engineering/fullstack-development-devops.md): 9 progetti
-- [Test, CI/CD e rilascio](technical/software-engineering/devops.md): 10 progetti
+- [Sviluppo full-stack](technical/software-engineering/fullstack-development-devops.md): 10 progetti
+- [Test, CI/CD e rilascio](technical/software-engineering/devops.md): 11 progetti
 - [LLM e intelligenza artificiale generativa](technical/software-engineering/llms-generative-ai.md): 9 progetti
 - [Ingegneria e governo degli agenti di IA](technical/software-engineering/ai-agent-engineering.md): 2 progetti
 - [ERP e applicazioni gestionali](technical/software-engineering/erp-business-applications.md): 5 progetti

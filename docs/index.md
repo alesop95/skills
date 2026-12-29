@@ -6,7 +6,7 @@ This site lists what I can do, competence by competence, and for each one the pr
 
 - [Network Design & Security](technical/infrastructure/networking-engineering-security.md): 2 projects
 - [Infrastructure & Virtualization](technical/infrastructure/infrastructure-virtualization.md): 8 projects
-- [Backup, Storage & Disaster Recovery](technical/infrastructure/backup-disaster-recovery.md): 5 projects
+- [Backup, Storage & Disaster Recovery](technical/infrastructure/backup-disaster-recovery.md): 4 projects
 - [Cloud Platforms & Services](technical/cloud/cloud-platforms-services.md): 5 projects
 
 ## Security
@@ -17,14 +17,14 @@ This site lists what I can do, competence by competence, and for each one the pr
 
 ## IT Operations
 
-- [System Administration & Troubleshooting](technical/it-operations/system-administration.md): 5 projects
+- [System Administration & Troubleshooting](technical/it-operations/system-administration.md): 4 projects
 - [Microsoft 365 Administration](technical/it-operations/microsoft-365-business.md): 2 projects
 - [Monitoring, Logging & Endpoint Management](technical/it-operations/monitoring-endpoint-management.md): 5 projects
 
 ## Software Engineering
 
-- [Full-Stack Development](technical/software-engineering/fullstack-development-devops.md): 9 projects
-- [Testing, CI/CD & Release Engineering](technical/software-engineering/devops.md): 10 projects
+- [Full-Stack Development](technical/software-engineering/fullstack-development-devops.md): 10 projects
+- [Testing, CI/CD & Release Engineering](technical/software-engineering/devops.md): 11 projects
 - [LLMs & Generative AI](technical/software-engineering/llms-generative-ai.md): 9 projects
 - [AI Agent Engineering & Governance](technical/software-engineering/ai-agent-engineering.md): 2 projects
 - [ERP & Business Applications](technical/software-engineering/erp-business-applications.md): 5 projects
