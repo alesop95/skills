@@ -1,6 +1,6 @@
 # ERP e applicazioni gestionali
 
-Come IT Manager seguo le applicazioni gestionali dell'azienda e scrivo codice che si collega ad esse. Lavoro soprattutto con un ERP open source attraverso la sua interfaccia XML-RPC: lettura delle righe degli ordini per i report di fatturazione mensile, estrazione di dati per l'analisi commerciale, caricamento di lead nel CRM.
+Come Head of IT seguo le applicazioni gestionali dell'azienda e scrivo codice che si collega ad esse. Lavoro soprattutto con un ERP open source attraverso la sua interfaccia XML-RPC: lettura delle righe degli ordini per i report di fatturazione mensile, estrazione di dati per l'analisi commerciale, caricamento di lead nel CRM.
 
 Migro anche sistemi gestionali fuori da piattaforme non più supportate, come un gestionale storico spostato da una versione di Ubuntu fuori supporto a una supportata in container, e un sistema di rilevazione presenze portato su un nuovo Windows Server. Sul portale clienti ho preso decisioni di progetto sull'integrazione con l'ERP, oggi sospesa. Non sono un consulente ERP: non configuro contabilità o moduli, integro le applicazioni e le tengo in esercizio.
 

@@ -1,6 +1,6 @@
 # Pianificazione e conduzione dei progetti
 
-Pianifico e conduco progetti IT come IT Manager di un'azienda di servizi linguistici. Il lavoro documentato è un intervento sulla rete portato avanti per fasi in più di un anno: prima la documentazione, poi la segmentazione in VLAN per classe di dispositivo, un audit del livello fisico ed elettrico, una campagna di hardening e la migrazione della telefonia, ciascuna registrata in una cronologia con le sue decisioni.
+Pianifico e conduco progetti IT come Head of IT di un'azienda di servizi linguistici. Il lavoro documentato è un intervento sulla rete portato avanti per fasi in più di un anno: prima la documentazione, poi la segmentazione in VLAN per classe di dispositivo, un audit del livello fisico ed elettrico, una campagna di hardening e la migrazione della telefonia, ciascuna registrata in una cronologia con le sue decisioni.
 
 Valuto gli strumenti prima di adottarli. Per pianificare attività con dipendenze ho confrontato quattro soluzioni con diagrammi di Gantt e installato una piattaforma open source, che per ora non è in uso, e lo dico. Ho costruito un portale di inventario e revisioni per supportare la parte operativa di un percorso di certificazione ISO/IEC 27001; è un pilota e l'effetto sulla preparazione agli audit non è misurato.
 

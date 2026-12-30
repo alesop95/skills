@@ -1,6 +1,6 @@
 # ERP y aplicaciones de gestión
 
-Como IT Manager superviso las aplicaciones de gestión de la empresa y escribo código que se conecta a ellas. Trabajo sobre todo con un ERP de código abierto a través de su interfaz XML-RPC: lectura de las líneas de pedido para los informes de facturación mensual, extracción de datos para el análisis comercial y carga de leads en el CRM.
+Como Head of IT superviso las aplicaciones de gestión de la empresa y escribo código que se conecta a ellas. Trabajo sobre todo con un ERP de código abierto a través de su interfaz XML-RPC: lectura de las líneas de pedido para los informes de facturación mensual, extracción de datos para el análisis comercial y carga de leads en el CRM.
 
 También migro sistemas de gestión fuera de plataformas sin soporte, como una aplicación de gestión histórica trasladada de una versión de Ubuntu sin soporte a una soportada en contenedores, y un sistema de control de presencia llevado a un nuevo Windows Server. En el portal de clientes tomé decisiones de diseño sobre la integración con el ERP, hoy suspendida. No soy consultor de ERP: no configuro contabilidad ni módulos, integro las aplicaciones y las mantengo en producción.
 

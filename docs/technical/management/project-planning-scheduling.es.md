@@ -1,6 +1,6 @@
 # Planificación y ejecución de proyectos
 
-Planifico y dirijo proyectos de TI como IT Manager de una empresa de servicios lingüísticos. El trabajo documentado es una intervención en la red llevada a cabo por fases durante más de un año: primero la documentación, luego la segmentación en VLAN por clase de dispositivo, una auditoría de la capa física y eléctrica, una campaña de hardening y la migración de la telefonía, registradas en una cronología con sus decisiones.
+Planifico y dirijo proyectos de TI como Head of IT de una empresa de servicios lingüísticos. El trabajo documentado es una intervención en la red llevada a cabo por fases durante más de un año: primero la documentación, luego la segmentación en VLAN por clase de dispositivo, una auditoría de la capa física y eléctrica, una campaña de hardening y la migración de la telefonía, registradas en una cronología con sus decisiones.
 
 Para planificar tareas con dependencias comparé cuatro opciones con diagramas de Gantt e instalé una plataforma de código abierto, que por ahora no se usa, y lo digo. Construí un portal de inventario y revisiones para apoyar la parte operativa de un camino de certificación ISO/IEC 27001; es un piloto y su efecto en la preparación de auditorías no está medido.
 

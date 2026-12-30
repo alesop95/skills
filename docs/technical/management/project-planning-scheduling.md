@@ -1,6 +1,6 @@
 # Project Planning & Delivery
 
-I plan and run IT projects as the IT Manager of a language services company. The documented work is a network overhaul carried out in stages over more than a year: documentation first, then VLAN segmentation by device class, an audit of the physical and electrical layer, a hardening campaign and a telephony migration, each recorded in a chronological log with its decisions.
+I plan and run IT projects as the Head of IT of a language services company. The documented work is a network overhaul carried out in stages over more than a year: documentation first, then VLAN segmentation by device class, an audit of the physical and electrical layer, a hardening campaign and a telephony migration, each recorded in a chronological log with its decisions.
 
 I also evaluate tools before adopting them. For task scheduling with dependencies I compared four Gantt options and installed an open source platform, which is not in use yet, and I say so. I built an inventory and review portal to support the operational side of an ISO/IEC 27001 certification path; it is a pilot and its effect on audit preparation is not measured.
 

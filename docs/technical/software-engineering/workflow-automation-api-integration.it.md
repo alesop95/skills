@@ -22,7 +22,7 @@ Python, PowerShell, FastAPI, Microsoft Graph, Exchange Online PowerShell, Window
 
 ### Progetti personali
 
-- [telegram-bot](https://alesop95.github.io/projects/personal/telegram-bot/) (09/2025 - 06/2026, fermo): Un bot Telegram in Python con bottoni inline, template e impostazioni per utente, con SQLite in locale e PostgreSQL in cloud, file Docker e un workflow GitHub Actions. La programmazione dei messaggi è ancora in sviluppo. Il progetto è fermo.
+- [telegram-bot](https://alesop95.github.io/projects/personal/telegram-bot/) (09/2025, fermo): Un prototipo di bot Telegram in Python: comandi, modelli e impostazioni per utente, schemi SQLite e PostgreSQL, file Docker e un workflow GitHub Actions. Così com'è scritto non parte, e la pagina spiega perché. Il progetto è fermo.
 
 ### Esperienze precedenti
 

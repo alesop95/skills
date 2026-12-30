@@ -1,6 +1,6 @@
 # LLMs & Generative AI
 
-I work with language models as components of working software, in the company where I am IT Manager and in personal projects. At work I built and measured local setups: an internal assistant that answers on company documents without sending them to external services, a translation quality checker that runs a local model first and an API model as a reserve, and a GPU benchmark with a whitepaper.
+I work with language models as components of working software, in the company where I am Head of IT and in personal projects. At work I built and measured local setups: an internal assistant that answers on company documents without sending them to external services, a translation quality checker that runs a local model first and an API model as a reserve, and a GPU benchmark with a whitepaper.
 
 In personal projects I use models through retrieval, tool servers (MCP) and local transcription pipelines, and I build with Claude Code every day. The level is applied engineering: I design the pipeline, the data boundaries and the measurements. Some of this work is still in test or stopped, and I say so on each page. I do not train models.
 
@@ -25,7 +25,7 @@ Ollama, Anthropic API, Claude Code, Qdrant, bge-m3, n8n, Model Context Protocol 
 - [legal-consultant](https://alesop95.github.io/projects/en/personal/legal-consultant/) (06/2026 - ongoing): A local MCP server that lets Claude Desktop search Italian law, with BM25 full-text search on SQLite and a one-click installer. I wrote it alone, with Claude Code. The case-law integration was studied but not built, and the tool is informational.
 - [local-audio-transcriptor](https://alesop95.github.io/projects/en/personal/local-audio-transcriptor/) (06/2026 - 10/2026, paused): An offline tool that turns audio and video into searchable text with WhisperX, adds Q&A with citations and summaries through a local model on Ollama, and translates subtitles offline. Semantic retrieval is not built. The project is stopped.
 - [lettore-doc](https://alesop95.github.io/projects/en/personal/lettore-doc/) (05/2026 - ongoing): A pipeline that turns local documents into a private knowledge graph and anonymized evidence for the public skills taxonomy. Deterministic scripts do most of the work; the model step is graph extraction with graphify in Claude Code, followed by human review.
-- [template-claude-developing](https://alesop95.github.io/projects/en/personal/template-claude-developing/) (06/2026 - ongoing): I use Claude Code and Codex daily across about thirty repositories, and this template is where I recorded what works: instruction budgets, model routing by task, local models on machines without a GPU. It is about working with models, not building them.
+- [template-claude-developing](https://alesop95.github.io/projects/en/personal/template-claude-developing/) (06/2026 - ongoing): I use Claude Code and Codex daily across about forty repositories, mine and at work, and this template is where I recorded what works: instruction budgets, model routing by task, local models on machines without a GPU. It is about working with models, not building them.
 
 ### Earlier work
 

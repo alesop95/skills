@@ -1,6 +1,6 @@
 # System Administration & Troubleshooting
 
-I administer servers and virtual infrastructure as the IT Manager of a language services company, where I am also the person who diagnoses the faults. The work I can document is mostly migrations: moving older Windows Server machines and a historical application onto supported systems, on a Proxmox VE virtualization host.
+I administer servers and virtual infrastructure as the Head of IT of a language services company, where I am also the person who diagnoses the faults. The work I can document is mostly migrations: moving older Windows Server machines and a historical application onto supported systems, on a Proxmox VE virtualization host.
 
 I work by isolating the cause with measurements before changing anything, for example separating a network segmentation symptom from a hardware fault, and by choosing to rebuild a service rather than recover a machine that would not boot. In my own projects I apply the same habits to Windows administration with PowerShell and scheduled tasks.
 
@@ -14,8 +14,8 @@ Proxmox VE, Windows Server 2022, Ubuntu Server 24.04 LTS, Docker, PowerShell, Wi
 
 *Company projects are described without names of the company, its customers or suppliers.*
 
-- [Software license migration and lifecycle management](https://alesop95.github.io/projects/en/company/software-license-lifecycle-management/) (01/2025 - 03/2025): I moved a network license manager from Windows Server 2012 R2 to 2022 during a hypervisor replacement, as the person deciding the steps. I discarded an incompatible installer, activated online and reinstalled the workstations from an administrative install point to avoid exceeding the licenses.
-- [Time and attendance software migration](https://alesop95.github.io/projects/en/company/time-attendance-software-management/) (02/2025, completed): I diagnosed a biometric reader that stopped syncing, ruling out cables and switches and tracing the symptom to VLAN segmentation, then replaced the reader. When the virtual machine looped on reboot, I migrated its IIS and MariaDB services to a new Windows Server 2022 machine.
+- [Software license migration and lifecycle management](https://alesop95.github.io/projects/en/company/software-license-lifecycle-management/) (01/2025 - 03/2025): I moved a network license manager from Windows Server 2012 R2 to 2022 during a hypervisor replacement, as the person deciding the steps. I discarded an incompatible installer, activated online and reinstalled the workstations from an administrative install point.
+- [Time and attendance software migration](https://alesop95.github.io/projects/en/company/time-attendance-software-management/) (02/2025, completed): I diagnosed a networked reader that stopped syncing, ruling out cables and switches and tracing the symptom to VLAN segmentation, then replaced the reader. When the virtual machine looped on reboot, I migrated its IIS and MariaDB services to a new Windows Server 2022 machine.
 - [Migration of a legacy management software to a supported operating system](https://alesop95.github.io/projects/en/company/legacy-management-software-migration/) (02/2026 - ongoing): I rebuilt a legacy management application on a virtual machine with a supported system, with containers and separate production and test instances.
 
 ### Personal projects

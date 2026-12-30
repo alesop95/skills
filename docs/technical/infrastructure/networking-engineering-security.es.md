@@ -18,7 +18,7 @@ VLAN 802.1Q, OPNsense, IPsec, firewall, cloud-managed Wi-Fi 7, PowerShell, Pytho
 
 *Los proyectos de empresa se describen sin los nombres de la empresa, sus clientes ni sus proveedores.*
 
-- [Diseño y documentación de la red corporativa](https://alesop95.github.io/projects/es/company/network-infrastructure-documentation/) (10/2024 - en curso; repositorio de documentación desde 06/2026): VLAN para personal, invitados y telefonía, puntos de acceso Wi-Fi 7 gestionados desde la nube, firewall de la sede y túnel IPsec a un centro de datos externo. Decido y aplico los cambios con el proveedor; la topología es un JSON que genera el mapa.
+- [Diseño y documentación de la red corporativa](https://alesop95.github.io/projects/es/company/network-infrastructure-documentation/) (10/2024 - en curso; repositorio de documentación desde 06/2026): VLAN para personal, invitados y telefonía, puntos de acceso Wi-Fi 7 gestionados desde la nube, firewall de la sede y VPN IPsec. Decido y aplico los cambios con el proveedor; la topología es un JSON que genera el mapa.
 
 ### Proyectos personales
 

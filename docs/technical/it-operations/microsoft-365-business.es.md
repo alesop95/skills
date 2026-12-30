@@ -1,6 +1,6 @@
 # Administración de Microsoft 365
 
-Administro Microsoft 365 para una empresa de servicios lingüísticos como IT Manager, sobre todo con scripts y menos desde el portal de administración. Uso PowerShell con Exchange Online y la API Microsoft Graph, con aplicaciones registradas que tienen solo permisos de lectura concedidos por el administrador, y autenticación por certificado cuando una tarea debe ejecutarse sin supervisión.
+Administro Microsoft 365 para una empresa de servicios lingüísticos como Head of IT, sobre todo con scripts y menos desde el portal de administración. Uso PowerShell con Exchange Online y la API Microsoft Graph, con aplicaciones registradas que tienen solo permisos de lectura concedidos por el administrador, y autenticación por certificado cuando una tarea debe ejecutarse sin supervisión.
 
 El trabajo que puedo mostrar abarca tres áreas: la monitorización de ocupación y cuotas de los buzones con avisos programados, la exportación de buzones completos a un archivo estático verificado, y la extracción de conversaciones de chat con cadena de custodia documentada. En cada caso compruebo la integridad contando elementos frente al servidor y dejo el borrado como fase separada y manual.
 

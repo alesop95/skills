@@ -21,7 +21,7 @@ Proxmox VE, PowerShell, AutoHotkey, Windows Task Scheduler, age, rclone, SQLite,
 
 ### Proyectos personales
 
-- [home-lab-cybersec-networking](https://alesop95.github.io/projects/es/personal/home-lab-cybersec-networking/) (01/2026 - en curso): Instalé un NAS TrueNAS SCALE sobre hardware retirado, con un pool ZFS en espejo sobre dos NVMe, y planifiqué el crecimiento del pool y la exportación y recuperación de la configuración del sistema. Las pruebas de recuperación están planificadas, aún no hechas.
+- [home-lab-cybersec-networking](https://alesop95.github.io/projects/es/personal/home-lab-cybersec-networking/) (01/2026 - en curso): Instalé un NAS TrueNAS SCALE sobre hardware retirado, con un pool ZFS en espejo sobre dos SSD SATA, y planifiqué el crecimiento del pool y la exportación y recuperación de la configuración del sistema. Las pruebas de recuperación están planificadas, aún no hechas.
 - [pw-manager](https://alesop95.github.io/projects/es/personal/pw-manager/) (06/2026, en pausa): Copias de la base de datos de un Vaultwarden autoalojado: copia coherente de SQLite, cifrado con age, subida a almacenamiento de objetos con rclone y retención de 30 días. Verifiqué la recuperación de la clave SSH desde el paquete cifrado tras reiniciar la VM.
 
 ### Experiencia anterior

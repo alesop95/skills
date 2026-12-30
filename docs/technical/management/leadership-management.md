@@ -1,6 +1,6 @@
 # IT Leadership & Vendor Management
 
-I am the IT Manager of a language services company. I am the technical owner of the network and the infrastructure, the person who decides and approves changes, and the point of contact with external providers and with management. The documentation of that role is in the projects below, not in a team organization chart.
+I am the Head of IT of a language services company. I am the technical owner of the network and the infrastructure, the person who decides and approves changes, and the point of contact with external providers and with management. The documentation of that role is in the projects below, not in a team organization chart.
 
 In software projects I work with other developers on the team. On the customer-facing translation portal the application design belongs to the team, and my part is security, maintenance, release and the project's documentation and governance. On the commercial data analysis I am the lead developer with the team, and I review the pull requests.
 
@@ -20,7 +20,7 @@ Git, GitHub pull requests, Architecture Decision Records, Markdown, ISO/IEC 2700
 
 - [Software license migration and lifecycle management](https://alesop95.github.io/projects/en/company/software-license-lifecycle-management/) (01/2025 - 03/2025): I led a license manager migration with the team. I decided the order of steps, the checks and the license scope; the provider was involved only for activations.
 - [Impact analysis and integrations on the company ERP](https://alesop95.github.io/projects/en/company/erp-integration-impact-analysis/) (05/2025 - ongoing): I am the technical contact for the external development supplier: I scope requests, review what is delivered and decide what reaches production.
-- [Scenia®: multilingual SaaS portal for a translation service](https://alesop95.github.io/projects/en/company/translation-service-portal/) (10/2024 - ongoing): I follow this team product as its IT Manager. The architecture and most of the code are by the team, and my focus is security, release and project governance.
+- [Scenia®: multilingual SaaS portal for a translation service](https://alesop95.github.io/projects/en/company/translation-service-portal/) (10/2024 - ongoing): I follow this team product as its Head of IT. The architecture and most of the code are by the team, and my focus is security, release and project governance.
 - [Commercial data analysis from two management systems and email, with leads for the CRM](https://alesop95.github.io/projects/en/company/commercial-data-analysis-leads/) (11/2026 - ongoing): I own the architecture and the data rules, and I review the pull requests of other team members who wrote the business SQL views. Releases go out with file fingerprints and the commit on the server.
 - [Corporate network design and documentation](https://alesop95.github.io/projects/en/company/network-infrastructure-documentation/) (10/2024 - ongoing; documentation repository since 06/2026): I am the sole technical owner and decision maker of the company network: I apply or approve every change, work with providers and report to management. AI agents drafted much of the text under written rules.
 

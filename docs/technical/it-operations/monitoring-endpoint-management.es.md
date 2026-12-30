@@ -1,6 +1,6 @@
 # Monitorización, registros y gestión de endpoints
 
-Construyo monitorización y recogida de registros para la infraestructura que superviso como IT Manager de una empresa de servicios lingüísticos. Las herramientas son mías, escritas en PowerShell y Python: un monitor diario de buzones con base de datos histórica y alertas por umbral, un script de instantánea que consulta la API del hipervisor y compara el resultado con la topología de red documentada, y un colector central de los accesos de los administradores de sistemas.
+Construyo monitorización y recogida de registros para la infraestructura que superviso como Head of IT de una empresa de servicios lingüísticos. Las herramientas son mías, escritas en PowerShell y Python: un monitor diario de buzones con base de datos histórica y alertas por umbral, un script de instantánea que consulta la API del hipervisor y compara el resultado con la topología de red documentada, y un colector central de los accesos de los administradores de sistemas.
 
 Las diseño para que la prueba la custodie alguien distinto de quien es objeto de ella, y las pruebo fuente por fuente, además de con pruebas locales. En estos proyectos no uso una suite de monitorización comercial, así que describo herramientas a medida y no la administración de una plataforma.
 
@@ -21,4 +21,4 @@ Python, PowerShell, Proxmox VE REST API, systemd, Debian, SQLite, pytest, RFC 31
 
 ### Proyectos personales
 
-- [windows-status](https://alesop95.github.io/projects/es/personal/windows-status/) (06/2026 - en curso): El estado de la máquina se regenera con scripts de solo lectura y dos fotografías se comparan para ver qué ha cambiado; la monitorización continua usa windows_exporter, Prometheus y Grafana.
+- [windows-status](https://alesop95.github.io/projects/es/personal/windows-status/) (06/2026 - en curso): El estado de la máquina se regenera con scripts de solo lectura y dos fotografías se comparan para ver qué ha cambiado; los scripts para la monitorización continua con windows_exporter, Prometheus y Grafana están escritos y aún no en servicio.

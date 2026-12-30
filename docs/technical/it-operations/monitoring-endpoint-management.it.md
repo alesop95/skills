@@ -1,6 +1,6 @@
 # Monitoraggio, raccolta log e gestione degli endpoint
 
-Costruisco monitoraggio e raccolta log per l'infrastruttura che seguo come IT Manager di un'azienda di servizi linguistici. Gli strumenti sono miei, scritti in PowerShell e Python: un monitor giornaliero delle caselle con database storico e avvisi a soglia, uno script di snapshot che interroga l'API dell'hypervisor e confronta il risultato con la topologia di rete documentata, e un collettore centrale degli accessi degli amministratori di sistema.
+Costruisco monitoraggio e raccolta log per l'infrastruttura che seguo come Head of IT di un'azienda di servizi linguistici. Gli strumenti sono miei, scritti in PowerShell e Python: un monitor giornaliero delle caselle con database storico e avvisi a soglia, uno script di snapshot che interroga l'API dell'hypervisor e confronta il risultato con la topologia di rete documentata, e un collettore centrale degli accessi degli amministratori di sistema.
 
 Li progetto in modo che la prova sia custodita separatamente da chi ne è oggetto, e li collaudo sorgente per sorgente oltre che con prove locali. In questi progetti non uso una suite di monitoraggio commerciale, quindi descrivo strumenti su misura e non l'amministrazione di una piattaforma.
 
@@ -21,4 +21,4 @@ Python, PowerShell, Proxmox VE REST API, systemd, Debian, SQLite, pytest, RFC 31
 
 ### Progetti personali
 
-- [windows-status](https://alesop95.github.io/projects/personal/windows-status/) (06/2026 - in corso): Lo stato della macchina si rigenera con script di sola lettura e due fotografie si confrontano per vedere che cosa è cambiato; il monitoraggio continuo usa windows_exporter, Prometheus e Grafana.
+- [windows-status](https://alesop95.github.io/projects/personal/windows-status/) (06/2026 - in corso): Lo stato della macchina si rigenera con script di sola lettura e due fotografie si confrontano per vedere che cosa è cambiato; gli script per il monitoraggio continuo con windows_exporter, Prometheus e Grafana sono scritti e non ancora in servizio.

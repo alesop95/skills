@@ -1,6 +1,6 @@
 # Amministrazione di sistema e diagnosi dei guasti
 
-Amministro server e infrastruttura virtuale come IT Manager di un'azienda di servizi linguistici, dove sono anche la persona che diagnostica i guasti. Il lavoro che posso documentare è soprattutto di migrazione: spostare macchine Windows Server più vecchie e un'applicazione storica su sistemi supportati, su un host di virtualizzazione Proxmox VE.
+Amministro server e infrastruttura virtuale come Head of IT di un'azienda di servizi linguistici, dove sono anche la persona che diagnostica i guasti. Il lavoro che posso documentare è soprattutto di migrazione: spostare macchine Windows Server più vecchie e un'applicazione storica su sistemi supportati, su un host di virtualizzazione Proxmox VE.
 
 Procedo isolando la causa con misure prima di cambiare qualcosa, per esempio distinguendo un sintomo di segmentazione di rete da un guasto hardware, e preferisco ricostruire un servizio piuttosto che recuperare una macchina che non si avvia. Nei miei progetti applico le stesse abitudini all'amministrazione di Windows con PowerShell e attività pianificate.
 
@@ -14,8 +14,8 @@ Proxmox VE, Windows Server 2022, Ubuntu Server 24.04 LTS, Docker, PowerShell, Wi
 
 *I progetti aziendali sono descritti senza i nomi dell'azienda, dei clienti e dei fornitori.*
 
-- [Migrazione del software di rilevazione presenze](https://alesop95.github.io/projects/company/time-attendance-software-management/) (02/2025, concluso): Ho diagnosticato un lettore biometrico che non sincronizzava ricondotto alla segmentazione in VLAN, poi ho sostituito il lettore. Quando la macchina virtuale è finita in un ciclo di riavvii, ho migrato i servizi IIS e MariaDB su un nuovo Windows Server 2022.
-- [Migrazione e gestione del ciclo di vita di licenze software](https://alesop95.github.io/projects/company/software-license-lifecycle-management/) (01/2025 - 03/2025): Ho spostato un gestore di licenze di rete da Windows Server 2012 R2 a 2022 durante la sostituzione dell'hypervisor, decidendo io i passi. Ho scartato un pacchetto incompatibile, attivato online e reinstallato le postazioni da un punto di installazione amministrativa per non superare le licenze.
+- [Migrazione del software di rilevazione presenze](https://alesop95.github.io/projects/company/time-attendance-software-management/) (02/2025, concluso): Ho diagnosticato un lettore di rete che non sincronizzava ricondotto alla segmentazione in VLAN, poi ho sostituito il lettore. Quando la macchina virtuale è finita in un ciclo di riavvii, ho migrato i servizi IIS e MariaDB su un nuovo Windows Server 2022.
+- [Migrazione e gestione del ciclo di vita di licenze software](https://alesop95.github.io/projects/company/software-license-lifecycle-management/) (01/2025 - 03/2025): Ho spostato un gestore di licenze di rete da Windows Server 2012 R2 a 2022 durante la sostituzione dell'hypervisor, decidendo io i passi. Ho scartato un pacchetto incompatibile, attivato online e reinstallato le postazioni da un punto di installazione amministrativa.
 - [Migrazione di un gestionale legacy a un sistema operativo supportato](https://alesop95.github.io/projects/company/legacy-management-software-migration/) (02/2026 - in corso): Ho ricostruito un gestionale legacy su una macchina virtuale con un sistema supportato, con contenitori e istanze separate di esercizio e collaudo.
 
 ### Progetti personali

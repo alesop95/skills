@@ -1,6 +1,6 @@
 # ERP & Business Applications
 
-As IT Manager I look after the business applications of the company, and I write code that connects to them. I work mostly with an open source ERP through its XML-RPC interface: reading order lines for monthly invoicing reports, extracting data for commercial analysis, and loading leads into the CRM.
+As Head of IT I look after the business applications of the company, and I write code that connects to them. I work mostly with an open source ERP through its XML-RPC interface: reading order lines for monthly invoicing reports, extracting data for commercial analysis, and loading leads into the CRM.
 
 I also migrate business systems off unsupported platforms, such as a legacy management application moved from an out-of-support Ubuntu release to a supported one in containers, and a time and attendance system moved to a new Windows Server. On the customer portal I took design decisions on the ERP integration, which is currently suspended. I am not an ERP consultant: I do not configure accounting or modules, I integrate and keep applications running.
 

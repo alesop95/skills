@@ -1,6 +1,6 @@
 # Microsoft 365 Administration
 
-I administer Microsoft 365 for a language services company as its IT Manager, mostly through scripts rather than the admin portal. I use PowerShell with Exchange Online and the Microsoft Graph API, with registered applications that have read-only permissions granted by the administrator, and certificate authentication when a task must run unattended.
+I administer Microsoft 365 for a language services company as its Head of IT, mostly through scripts rather than the admin portal. I use PowerShell with Exchange Online and the Microsoft Graph API, with registered applications that have read-only permissions granted by the administrator, and certificate authentication when a task must run unattended.
 
 The work I can show covers three areas: monitoring mailbox occupancy and quotas with scheduled alerts, exporting full mailboxes to a verified static archive, and extracting chat conversations with a documented chain of custody. In each case I check completeness by counting items against the server and I keep deletion as a separate, manual step.
 

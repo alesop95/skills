@@ -13,7 +13,7 @@ Claude Code, Codex, Model Context Protocol (MCP), Python, PowerShell, Markdown, 
 ### Proyectos personales
 
 - [spanish-learning](https://alesop95.github.io/projects/es/personal/spanish-learning/) (07/2026, en pausa): Un sistema de tutoría de español sobre Claude Code con tres subagentes (tutor, recuperador, examinador), comandos slash y una base de conocimiento local. Se impartió una lección; el enlace en vivo con Anki no está activo. El proyecto está parado.
-- [template-claude-developing](https://alesop95.github.io/projects/es/personal/template-claude-developing/) (06/2026 - en curso): Un sistema portable escrito en solitario: memoria y decisiones versionadas en el repositorio, reglas siempre activas con presupuesto de tamaño medido, 21 skills, hooks, matriz de paridad entre Claude Code y Codex, commits manuales. Lo usan unos treinta repositorios. 365 commits desde junio de 2026.
+- [template-claude-developing](https://alesop95.github.io/projects/es/personal/template-claude-developing/) (06/2026 - en curso): Un sistema portable: memoria y decisiones versionadas en el repositorio, reglas siempre activas con presupuesto de tamaño medido, 22 skills, hooks, matriz de paridad entre Claude Code y Codex, commits manuales. Lo usan unos cuarenta repositorios. En desarrollo desde junio de 2026.
 
 ### Experiencia anterior
 

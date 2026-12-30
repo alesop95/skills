@@ -13,7 +13,7 @@ Claude Code, Codex, Model Context Protocol (MCP), Python, PowerShell, Markdown, 
 ### Personal projects
 
 - [spanish-learning](https://alesop95.github.io/projects/en/personal/spanish-learning/) (07/2026, paused): A Spanish tutoring system built on Claude Code with three subagents (tutor, retriever, examiner), slash commands and a local knowledge base. One lesson was delivered; the live Anki link is not active. The project is stopped.
-- [template-claude-developing](https://alesop95.github.io/projects/en/personal/template-claude-developing/) (06/2026 - ongoing): A portable system I wrote alone: memory and decisions versioned in the repository, always-on rules under a measured size budget, 21 system skills, hooks, a Claude Code to Codex parity matrix, manual commits. About thirty repositories use it. 365 commits since June 2026.
+- [template-claude-developing](https://alesop95.github.io/projects/en/personal/template-claude-developing/) (06/2026 - ongoing): A portable system: memory and decisions versioned in the repository, always-on rules under a measured size budget, 22 system skills, hooks, a Claude Code to Codex parity matrix, manual commits. About forty repositories use it. In development since June 2026.
 
 ### Earlier work
 
